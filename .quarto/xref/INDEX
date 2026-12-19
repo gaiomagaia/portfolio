@@ -1,0 +1,41 @@
+{
+  "about.qmd": {
+    "about.html": "7b75c311"
+  },
+  "index.qmd": {
+    "index.html": "b43e6930"
+  },
+  "en.qmd": {
+    "en.html": "9bdfc3e9"
+  },
+  "projectos.qmd": {
+    "projectos.html": "f30756e4"
+  },
+  "contactos.qmd": {
+    "contactos.html": "c8a94575"
+  },
+  "experiencia.qmd": {
+    "experiencia.html": "224d96ce"
+  },
+  "formacao.qmd": {
+    "formacao.html": "216c7ef1"
+  },
+  "skills.qmd": {
+    "skills.html": "3e89cf4a"
+  },
+  "contact-en.qmd": {
+    "contact-en.html": "1f53f59a"
+  },
+  "education-en.qmd": {
+    "education-en.html": "cf787305"
+  },
+  "experience-en.qmd": {
+    "experience-en.html": "ad0ba3b7"
+  },
+  "projects-en.qmd": {
+    "projects-en.html": "071659b4"
+  },
+  "skills-en.qmd": {
+    "skills-en.html": "eaa49642"
+  }
+}

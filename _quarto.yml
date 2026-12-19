@@ -1,0 +1,44 @@
+project:
+  type: website
+  resources:
+    - "*.png"
+
+website:
+  title: "Statistics | Data Analyst | M&E | Business Intelligence"
+  navbar:
+    right:
+      - text: "PT"
+        menu:
+          - href: index.qmd
+            text: "Sobre mim"
+          - href: skills.qmd
+            text: "Competências"
+          - href: projectos.qmd
+            text: "Projectos"
+          - href: experiencia.qmd
+            text: "Experiência"
+          - href: formacao.qmd
+            text: "Formação"
+          - href: contactos.qmd
+            text: "Contactos"
+      - text: "EN"
+        menu:
+          - href: en.qmd
+            text: "About Me"
+          - href: skills-en.qmd
+            text: "Skills"
+          - href: projects-en.qmd
+            text: "Projects"
+          - href: experience-en.qmd
+            text: "Experience"
+          - href: education-en.qmd
+            text: "Education"
+          - href: contact-en.qmd
+            text: "Contact"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css

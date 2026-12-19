@@ -1,0 +1,49 @@
+/* ===== Animação de entrada ===== */
+#quarto-content {
+  animation: aparecer 1.2s ease-out both;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Skills: cartões ===== */
+.skgrid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 600px) {
+  .skgrid { grid-template-columns: 1fr; }
+}
+
+.sk {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.sk .bi {
+  font-size: 2rem;
+  color: var(--bs-primary);
+}
+
+.sk h4 {
+  margin: 8px 0;
+}
+
+.sk p {
+  margin: 8px 0 0;
+}
+
+/* ===== Etiquetas das ferramentas ===== */
+.tags span {
+  display: inline-block;
+  font-size: 0.75rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 20px;
+  padding: 2px 10px;
+  margin: 0 6px 6px 0;
+}

@@ -1,0 +1,32 @@
+---
+title: "Formação"
+lang: pt
+page-layout: full
+---
+
+```{=html}
+<div class="expgrid edugrid">
+
+<details class="exp edu"><summary><img class="logo" src="logo-uem.png" alt="UEM" onerror="this.style.display='none'"><div><span class="badge-atual">EM CURSO</span><h3>Universidade Eduardo Mondlane (UEM)</h3><p class="cargo">Licenciatura em Estatística</p></div></summary>
+<div class="edu-body"><p>Licenciatura em Estatística, em fase de conclusão. Formação base em estatística e análise de dados.</p><img class="shot" src="cert-uem.png" alt="Declaração UEM" onerror="this.style.display='none'"></div></details>
+
+<details class="exp edu"><summary><img class="logo" src="logo-dsa.png" alt="Data Science Academy" onerror="this.style.display='none'"><div><h3>Data Science Academy</h3><p class="cargo">Certificado em Fundamentos de Ciência de Dados e Inteligência Artificial · Set 2026</p></div></summary>
+<div class="edu-body"><p>Formação nos fundamentos de ciência de dados e inteligência artificial.</p><img class="shot" src="cert-dsa.png" alt="Certificado Data Science Academy" onerror="this.style.display='none'"></div></details>
+
+<details class="exp edu"><summary><img class="logo" src="logo-yali.png" alt="YALI Network" onerror="this.style.display='none'"><div><h3>YALI Network · Young African Leaders Initiative</h3><p class="cargo">Certificado em Fundamentos de Liderança Responsável para Empresários · Jan 2026</p></div></summary>
+<div class="edu-body"><p>Formação de desenvolvimento profissional em liderança responsável. Certificado de conclusão, não emitido por uma instituição académica.</p><img class="shot" src="cert-yali.png" alt="Certificado YALI Network" onerror="this.style.display='none'"></div></details>
+
+<details class="exp edu"><summary><img class="logo" src="logo-fds.png" alt="FDS" onerror="this.style.display='none'"><div><h3>Fundação para o Desenvolvimento Socioeconómico (FDS)</h3><p class="cargo">Certificado em Monitoria e Avaliação de Projectos · Nov 2025</p></div></summary>
+<div class="edu-body"><p>Formação em monitoria e avaliação de projectos.</p><img class="shot" src="cert-fds.png" alt="Certificado FDS" onerror="this.style.display='none'"></div></details>
+
+<details class="exp edu"><summary><img class="logo" src="logo-excel.png" alt="Excel Academy" onerror="this.style.display='none'"><div><h3>Excel Academy</h3><p class="cargo">Certificado em Análise de Dados · Mai 2025</p></div></summary>
+<div class="edu-body"><p>Formação em análise de dados com Excel.</p><img class="shot" src="cert-excel.png" alt="Certificado Excel Academy" onerror="this.style.display='none'"></div></details>
+
+<details class="exp edu"><summary><img class="logo" src="logo-energyworks.png" alt="EnergyWorks" onerror="this.style.display='none'"><div><h3>EnergyWorks</h3><p class="cargo">Certificado em Gestão da Qualidade, ISO 9001:2015 · Ago 2024</p></div></summary>
+<div class="edu-body"><p>Formação em gestão da qualidade segundo a norma ISO 9001:2015.</p><img class="shot" src="cert-energyworks.png" alt="Certificado EnergyWorks" onerror="this.style.display='none'"></div></details>
+
+<details class="exp edu"><summary><img class="logo" src="logo-polimi.png" alt="Politecnico di Milano e UEM" onerror="this.style.display='none'"><div><h3>Politecnico di Milano &amp; UEM</h3><p class="cargo">Certificado em Cibersegurança · Jul 2024</p></div></summary>
+<div class="edu-body"><p>Formação em cibersegurança, em parceria entre o Politecnico di Milano e a UEM.</p><img class="shot" src="cert-polimi.png" alt="Certificado Politecnico di Milano e UEM" onerror="this.style.display='none'"></div></details>
+
+</div>
+```

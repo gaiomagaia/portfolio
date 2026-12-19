@@ -1,0 +1,16 @@
+---
+title: "Competências"
+lang: pt
+page-layout: full
+---
+
+```{=html}
+<div class="skgrid">
+<div class="sk"><i class="bi bi-graph-up"></i><h4>Análise de dados</h4><div class="tags"><span class="python">Python</span><span class="r">R</span><span class="spss">SPSS</span><span class="excel">Excel</span></div><p>Análise estatística e de tendências<br>Apoio à decisão com evidências</p></div>
+<div class="sk"><i class="bi bi-database-check"></i><h4>Gestão de dados</h4><div class="tags"><span class="excel">Excel</span><span class="sql">SQL</span><span class="api">API</span></div><p>Limpeza, validação e harmonização<br>Controlo de qualidade e consistência</p></div>
+<div class="sk"><i class="bi bi-clipboard-data"></i><h4>Inquéritos e recolha</h4><div class="tags"><span class="kobo">KoBoToolbox</span><span class="kobo">KoBoCollect</span><span class="forms">Google Forms</span><span class="lemi">Lemi Survey</span></div><p>Questionários e capacitação de inquiridores<br>Fluxo do questionário à análise</p></div>
+<div class="sk"><i class="bi bi-bullseye"></i><h4>M&amp;A e investigação</h4><div class="tags"><span class="spss">SPSS</span><span class="excel">Excel</span><span class="r">R</span></div><p>Definição e seguimento de indicadores<br>Análise de dados de impacto</p></div>
+<div class="sk"><i class="bi bi-boxes"></i><h4>Análise operacional</h4><div class="tags"><span class="excel">Excel</span><span class="python">Python</span><span class="erp">ERP</span></div><p>Ajustes de stock e inventário<br>Seguimento de acções correctivas</p></div>
+<div class="sk"><i class="bi bi-bar-chart-line"></i><h4>Visualização e relatórios</h4><div class="tags"><span class="powerbi">Power BI</span><span class="excel">Excel</span></div><p>Dashboards e relatórios analíticos<br>Conclusões para equipas não técnicas</p></div>
+</div>
+```

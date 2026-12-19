@@ -1,0 +1,28 @@
+---
+title: "Gaio Cotane João Magaia"
+subtitle: "Analista de Dados | Estatística | Business Intelligence"
+lang: pt
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://linkedin.com/in/gaio-magaia-4169251b1"
+    - icon: github
+      text: GitHub
+      href: "https://github.com/Khotane"
+    - icon: envelope
+      text: Email
+      href: "mailto:cotanegayo@gmail.com"
+---
+
+## Sobre mim
+
+Sou Analista de Dados e profissional de Estatística, com quatro anos de experiência com dados operacionais, de projectos, de inquéritos e de investigação. Procuro compreender o problema por trás dos dados, melhorar a sua qualidade e transformar informação em conclusões práticas para melhores decisões.
+
+A minha experiência abrange gestão de dados, análise estatística, monitoria e avaliação, elaboração de inquéritos, qualidade de dados de campo, ajustes de inventário, monitoria de processos de produção, dashboards e relatórios analíticos. Trabalhei com equipas multidisciplinares em ambientes humanitários, de desenvolvimento, académicos e operacionais, apoiando a análise técnica e as decisões do dia-a-dia.
+
+Uso Excel, Power BI, Python, R, SPSS e noções de SQL para extrair, transformar e processar dados, analisá-los e interpretá-los, e comunicar os resultados com clareza. Estou a concluir a Licenciatura em Estatística na Universidade Eduardo Mondlane e continuo a desenvolver competências em ciência de dados, automação e business intelligence.
+
+Sou analítico, organizado e curioso sobre como os dados podem melhorar processos, revelar padrões e apoiar soluções mais eficientes.
+

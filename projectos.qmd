@@ -1,0 +1,111 @@
+---
+title: "Projectos"
+lang: pt
+page-layout: full
+---
+
+```{=html}
+<div id="lista" class="expgrid">
+<a class="exp clicavel" href="#p1"><img src="negativestock.png" alt="Relatório de stock negativo" onerror="this.style.display='none'"><div class="info"><h3>Relatório de Stock Negativo</h3><p class="cargo">Automatização e lista de acções correctivas</p><p>Do processo manual a um relatório automático em Python, com painel em Excel.</p><div class="tags"><span class="vscode">VS Code</span><span class="python">Python</span><span class="excel">Excel</span></div><p class="mais">Ver projecto →</p></div></a>
+<a class="exp clicavel" href="#p4"><img src="stockadjust.png" alt="Painel de ajustes de stock" onerror="this.style.display='none'"><div class="info"><h3>Painel Semanal de Ajustes de Stock</h3><p class="cargo">Group VIP SPAR · Actual</p><p>Análise semanal das perdas por tipo de ajuste, com destaque para Shrinkage e Theft.</p><div class="tags"><span class="excel">Excel</span><span class="powerbi">Power BI</span></div><p class="mais">Ver projecto →</p></div></a>
+<a class="exp clicavel" href="#p3"><img src="nampula.png" alt="Painel de monitoria, Nampula" onerror="this.style.display='none'"><div class="info"><h3>Painel de Monitoria do Inquérito Educacional e Social, Nampula</h3><p class="cargo">Save the Children e UEM · 2023 – 2025</p><p>Dados recolhidos de forma remota e presencial, validados e apresentados num painel.</p><div class="tags"><span class="excel">Excel</span><span class="powerbi">Power BI</span></div><p class="mais">Ver projecto →</p></div></a>
+<a class="exp clicavel" href="#p2"><img src="gazaasr.png" alt="Painel de acompanhamento diário, Gaza" onerror="this.style.display='none'"><div class="info"><h3>Estudo de Literacia e Numeracia, Gaza</h3><p class="cargo">Save the Children e Universidade Pedagógica · Out 2025 – Fev 2026</p><p>Estudo comparativo entre grupo de controlo e grupo de intervenção, com acompanhamento diário da recolha.</p><div class="tags"><span class="kobo">KoBoToolbox</span><span class="excel">Excel</span><span class="powerbi">Power BI</span><span class="r">R</span><span class="spss">SPSS</span></div><p class="mais">Ver projecto →</p></div></a>
+</div>
+
+<div id="p1" class="projeto" hidden>
+<a class="voltar" href="#inicio">← Voltar aos projectos</a>
+<h2>Relatório de Stock Negativo</h2>
+<div class="tags"><span class="vscode">VS Code</span><span class="python">Python</span><span class="excel">Excel</span></div>
+<img class="shot" src="negativestock.png" alt="Painel do relatório de stock negativo" onerror="this.style.display='none'">
+<h4>Contexto</h4>
+<p>O sistema da empresa regista produtos com stock negativo, ou seja, quantidades que não correspondem ao stock real. Cada ocorrência tem de ser analisada e corrigida nos vários locais.</p>
+<h4>Antes</h4>
+<p>Quando cheguei à empresa, este relatório era preparado manualmente.</p>
+<h4>Solução</h4>
+<p>Desenvolvi um processo em Python, no VS Code, que lê os dados, classifica cada negativo e gera o relatório em Excel, com um painel principal e a lista de acções.</p>
+<h4>Resultado</h4>
+<p>Menor tempo de resposta na preparação do relatório e um acompanhamento mais organizado das acções.</p>
+<h4>Lista de acções (action list)</h4>
+<p>Cada negativo fica classificado como <b>Zero</b>, <b>Ajuste</b> ou <b>Transferência</b>, e é acompanhado como novo, remanescente ou resolvido.</p>
+<h4>Indicadores</h4>
+<table class="table">
+<tr><th>KPI</th><th>Significado</th></tr>
+<tr><td>Items Checked</td><td>Total de produtos/códigos de barras analisados</td></tr>
+<tr><td>Negative Occurrences</td><td>Total de ocorrências negativas nos diferentes locais</td></tr>
+<tr><td>Primary Remarks</td><td>Principal ocorrência negativa atribuída ao produto</td></tr>
+<tr><td>Secondary Remarks</td><td>Negativos adicionais do mesmo produto noutros locais</td></tr>
+<tr><td>Accounted For</td><td>Total de negativos reconciliados pelo sistema</td></tr>
+<tr><td>Difference</td><td>Controlo de reconciliação (deve ser 0)</td></tr>
+<tr><td>Zero</td><td>Negativo dentro da regra definida para zeroing</td></tr>
+<tr><td>Adjustment</td><td>Negativo que requer correcção ou ajuste</td></tr>
+<tr><td>Transfer</td><td>Possível cobertura com stock disponível noutro local</td></tr>
+<tr><td>New Negative</td><td>Problema novo, que não constava do relatório anterior</td></tr>
+<tr><td>Remaining</td><td>Problema do relatório anterior que continua</td></tr>
+<tr><td>Resolved</td><td>Problema anterior que deixou de ser negativo</td></tr>
+</table>
+</div>
+
+<div id="p2" class="projeto" hidden>
+<a class="voltar" href="#inicio">← Voltar aos projectos</a>
+<h2>Estudo de Literacia e Numeracia, Gaza</h2>
+<div class="tags"><span class="kobo">KoBoToolbox</span><span class="excel">Excel</span><span class="powerbi">Power BI</span><span class="r">R</span><span class="spss">SPSS</span></div>
+<img class="shot" src="gazaasr.png" alt="Painel de acompanhamento diário do inquérito, Gaza" onerror="this.style.display='none'">
+<div class="kpis"><div><b>300</b>meta de inquéritos</div><div><b>305</b>alcançados</div><div><b>102%</b>de realização</div></div>
+<h4>Contexto</h4>
+<p>Estudo comparativo entre dois grupos de crianças na província de Gaza: um grupo de controlo, que não recebeu formação antes de entrar na 1.ª classe, e um grupo de intervenção, que a recebeu. O objectivo era medir os níveis de literacia e numeracia das crianças. Estudo de base (SCIT) realizado com a Save the Children e a Universidade Pedagógica, nos distritos de Chongoene, Limpopo e Manjacaze.</p>
+<h4>O meu papel</h4>
+<p>Supervisor de dados de campo e qualidade de dados: acompanhei 10 inquiridores em três distritos e verifiquei a completude e a consistência dos dados recolhidos.</p>
+<h4>Solução</h4>
+<p>Os dados foram recolhidos com o KoBoToolbox e tratados em Excel e Power BI, onde construí os painéis de acompanhamento diário (meta e alcançado por distrito e escola) e de controlo da qualidade da recolha. A análise e a interpretação dos dados foram feitas em R e SPSS.</p>
+<h4>Resultado</h4>
+<p>A meta de 300 inquéritos foi atingida (305, ou 102%), com acompanhamento diário do progresso por distrito.</p>
+<h4>Perfil dos alunos</h4>
+<p>Um segundo painel caracteriza a amostra: sexo, relação com o cuidador, crianças com e sem necessidades educativas especiais, línguas faladas e distribuição da amostra por escola e turma.</p>
+<img class="shot" src="gazaperfil.png" alt="Painel do perfil dos alunos" onerror="this.style.display='none'">
+</div>
+
+<div id="p3" class="projeto" hidden>
+<a class="voltar" href="#inicio">← Voltar aos projectos</a>
+<h2>Painel de Monitoria do Inquérito Educacional e Social, Nampula</h2>
+<div class="tags"><span class="excel">Excel</span><span class="powerbi">Power BI</span></div>
+<img class="shot" src="nampula.png" alt="Painel de monitoria do inquérito em Nampula" onerror="this.style.display='none'">
+<div class="kpis"><div><b>355</b>famílias abrangidas</div><div><b>349</b>crianças inquiridas</div><div><b>97,46%</b>de inquiridos</div></div>
+<h4>Contexto</h4>
+<p>Inquérito de monitoria educacional e social a famílias de três comunidades da província de Nampula (Angoche, Meconta e Liupo), realizado no âmbito de uma avaliação de impacto, com a Save the Children e a UEM.</p>
+<h4>Recolha de dados</h4>
+<p>Os dados foram recolhidos de forma remota e presencial. Comparei os dois conjuntos para identificar inconsistências e avaliar a fiabilidade das respostas.</p>
+<h4>Solução</h4>
+<p>Organizei e validei os dados em Excel e construí um painel em Power BI com filtros por comunidade, sexo, ano de nascimento, classe frequentada e relação com a criança.</p>
+<h4>O que o painel mostra</h4>
+<p>Cobertura por comunidade e por escola, frequência escolar e repetência, crianças com dificuldades, famílias sem acesso a tecnologias e taxas de literacia e numeracia.</p>
+</div>
+
+<div id="p4" class="projeto" hidden>
+<a class="voltar" href="#inicio">← Voltar aos projectos</a>
+<h2>Painel Semanal de Ajustes de Stock</h2>
+<div class="tags"><span class="excel">Excel</span><span class="powerbi">Power BI</span></div>
+<img class="shot" src="stockadjust.png" alt="Painel de ajustes de stock" onerror="this.style.display='none'">
+<h4>Contexto</h4>
+<p>Relatório semanal do Group VIP SPAR que analisa os ajustes de stock (quantidades) nas lojas e quanto se perdeu com eles.</p>
+<h4>Análise</h4>
+<p>O valor é separado por tipo de ajuste: ajuste positivo, ajuste negativo, Set to Zero e sem ajuste. Das perdas, analisam-se com mais profundidade as causas <b>Shrinkage</b> (quebras) e <b>Theft</b> (furto).</p>
+<h4>Solução</h4>
+<p>Tratei a base e construí as fórmulas de análise em Excel, e criei a visualização em Power BI: perda total, perda em percentagem das vendas e do stock contado, e artigos com perda, com o detalhe por loja, departamento e produto.</p>
+<h4>Estrutura</h4>
+<p>Três páginas: visão geral, ajustes de stock e revisão de produtos. Os filtros permitem escolher o período, a loja, o tipo de ajuste e o motivo do ajuste.</p>
+<h4>Utilização</h4>
+<p>Apoia a identificação das lojas e dos produtos com mais perdas e a decisão sobre acções correctivas.</p>
+</div>
+```
+
+<script>
+function mostrar() {
+  var alvo = document.getElementById(location.hash.slice(1));
+  var ok = alvo && alvo.classList.contains('projeto');
+  document.getElementById('lista').hidden = ok;
+  document.querySelectorAll('.projeto').forEach(function (p) { p.hidden = !(ok && p === alvo); });
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', mostrar);
+mostrar();
+</script>

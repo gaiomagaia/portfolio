@@ -1,0 +1,17 @@
+---
+title: "Experiência"
+lang: pt
+page-layout: full
+---
+
+```{=html}
+<div class="expgrid">
+<div class="exp"><span class="badge-atual">ATUAL</span><h3>Group VIP SPAR</h3><p class="cargo">Analista de Dados / Apoio a Dados de Inventário · Actual</p><ul class="checks"><li>Registo e actualização de produtos, promoções e embalagens</li><li>Consistência de produtos; análise de ajustes e stock negativo</li><li>Apoio a inventários e verificação de registos nas lojas</li></ul><div class="tags"><span class="excel">Excel</span><span class="powerbi">Power BI</span><span class="vscode">VS Code</span></div></div>
+<div class="exp"><h3>Save the Children e Universidade Pedagógica, Gaza</h3><p class="cargo">Supervisor de Dados de Campo / Qualidade de Dados · Out 2025 – Fev 2026</p><ul class="checks"><li>Verificação de completude e consistência; seguimento de falhas</li><li>KoBoToolbox integrado com Power BI para monitorar a qualidade</li><li>Análise e interpretação de dados em SPSS e R</li><li>Supervisão de 10 inquiridores em três distritos</li></ul><div class="tags"><span class="kobo">KoBoToolbox</span><span class="powerbi">Power BI</span><span class="spss">SPSS</span><span class="r">R</span><span class="excel">Excel</span></div></div>
+<div class="exp"><h3>Avaliação Final do ERDAP, MAEFP e GIZ</h3><p class="cargo">Analista de Dados / M&amp;A · Consultoria de 45 dias</p><ul class="checks"><li>Questionário construído no KoBoToolbox e formação de recolectores</li><li>Limpeza, validação e análise estatística</li><li>Indicadores e relatórios analíticos</li></ul><div class="tags"><span class="kobo">KoBoToolbox</span><span class="excel">Excel</span><span class="powerbi">Power BI</span></div></div>
+<div class="exp"><h3>Projecto ReAL, Save the Children e FACED-UEM</h3><p class="cargo">Analista de Dados · 2023 – 2025</p><ul class="checks"><li>Análise de dados de inquéritos para avaliação de impacto</li><li>Comparação de dados remotos e presenciais</li><li>Controlo de qualidade, dashboards e relatórios</li></ul><div class="tags"><span class="excel">Excel</span><span class="powerbi">Power BI</span></div></div>
+<div class="exp"><h3>Universidade Eduardo Mondlane</h3><p class="cargo">Assistente de Investigação · Abr 2025 – Mar 2026</p><ul class="checks"><li>Preparação de dados para investigação de doutoramento</li><li>Apoio à análise e interpretação de resultados</li></ul><div class="tags"><span class="r">R</span><span class="spss">SPSS</span><span class="excel">Excel</span></div></div>
+<div class="exp"><h3>Sociedade &amp; Territórios / Projecto TotalEnergies</h3><p class="cargo">Consultor de Dados · Mar – Jun 2025</p><ul class="checks"><li>Recolha de dados em zonas de pouca conectividade</li><li>Dashboards de acompanhamento da recolha</li><li>Coordenação com equipas de campo</li></ul><div class="tags"><span class="excel">Excel</span><span class="powerbi">Power BI</span></div></div>
+<div class="exp"><h3>UNAC Moçambique</h3><p class="cargo">Analista de Inquéritos e Digitador de Dados · Dez 2022 – Jan 2023</p><ul class="checks"><li>Revisão de questionários e introdução de dados</li><li>Verificação de completude e consistência</li></ul><div class="tags"><span class="excel">Excel</span><span class="platform">Plataforma da empresa</span></div></div>
+</div>
+```

@@ -1,0 +1,23 @@
+/* ===== Experiência: blocos de dois ===== */
+.expgrid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 800px) {
+  .expgrid { grid-template-columns: 1fr; }
+}
+
+.expgrid .exp { margin-bottom: 0; }
+.expgrid .checks { grid-template-columns: 1fr; }
+.expgrid .badge-atual { position: static; display: inline-block; margin-bottom: 8px; }
+
+/* ===== Cores das ferramentas ===== */
+.tags .excel    { background: #1d6f42; color: #fff; border-color: #1d6f42; }
+.tags .powerbi  { background: #f2c811; color: #222; border-color: #f2c811; }
+.tags .vscode   { background: #007acc; color: #fff; border-color: #007acc; }
+.tags .kobo     { background: #00a3a1; color: #fff; border-color: #00a3a1; }
+.tags .spss     { background: #7b5ea7; color: #fff; border-color: #7b5ea7; }
+.tags .r        { background: #276dc3; color: #fff; border-color: #276dc3; }
+.tags .platform { background: #6c757d; color: #fff; border-color: #6c757d; }

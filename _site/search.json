@@ -1,0 +1,317 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Gaio Cotane João Magaia",
+    "section": "",
+    "text": "Sou Analista de Dados e profissional de Estatística, com quatro anos de experiência com dados operacionais, de projectos, de inquéritos e de investigação. Procuro compreender o problema por trás dos dados, melhorar a sua qualidade e transformar informação em conclusões práticas para melhores decisões.\nA minha experiência abrange gestão de dados, análise estatística, monitoria e avaliação, elaboração de inquéritos, qualidade de dados de campo, ajustes de inventário, monitoria de processos de produção, dashboards e relatórios analíticos. Trabalhei com equipas multidisciplinares em ambientes humanitários, de desenvolvimento, académicos e operacionais, apoiando a análise técnica e as decisões do dia-a-dia.\nUso Excel, Power BI, Python, R, SPSS e noções de SQL para extrair, transformar e processar dados, analisá-los e interpretá-los, e comunicar os resultados com clareza. Estou a concluir a Licenciatura em Estatística na Universidade Eduardo Mondlane e continuo a desenvolver competências em ciência de dados, automação e business intelligence.\nSou analítico, organizado e curioso sobre como os dados podem melhorar processos, revelar padrões e apoiar soluções mais eficientes."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html#competências",
+    "href": "index.html#competências",
+    "title": "Gaio Magaia",
+    "section": "Competências",
+    "text": "Competências\n\nLinguagens: R e Python\nAnálise: (ex.: limpeza de dados, estatística, visualização)\nFerramentas: (ex.: Excel, Power BI, SQL; deixe só as que usa)"
+  },
+  {
+    "objectID": "index.html#actividades-actuais",
+    "href": "index.html#actividades-actuais",
+    "title": "Gaio Magaia",
+    "section": "Actividades actuais",
+    "text": "Actividades actuais\n\n(o que está a fazer agora: trabalho, estudos ou formação)"
+  },
+  {
+    "objectID": "index.html#contacto",
+    "href": "index.html#contacto",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Contacto",
+    "text": "Contacto\nEstou aberto a oportunidades nas áreas de Análise de Dados, Business Intelligence, Operações de Dados, Monitoria e Avaliação e Gestão de Bases de Dados.\nLinkedIn | GitHub | Kaggle | E-mail | Telefone"
+  },
+  {
+    "objectID": "projectos.html",
+    "href": "projectos.html",
+    "title": "Projectos",
+    "section": "",
+    "text": "Relatório de Stock NegativoAutomatização e lista de acções correctivasDo processo manual a um relatório automático em Python, com painel em Excel.VS CodePythonExcelVer projecto →\nPainel Semanal de Ajustes de StockGroup VIP SPAR · ActualAnálise semanal das perdas por tipo de ajuste, com destaque para Shrinkage e Theft.ExcelPower BIVer projecto →\nPainel de Monitoria do Inquérito Educacional e Social, NampulaSave the Children e UEM · 2023 – 2025Dados recolhidos de forma remota e presencial, validados e apresentados num painel.ExcelPower BIVer projecto →\nEstudo de Literacia e Numeracia, GazaSave the Children e Universidade Pedagógica · Out 2025 – Fev 2026Estudo comparativo entre grupo de controlo e grupo de intervenção, com acompanhamento diário da recolha.KoBoToolboxExcelPower BIRSPSSVer projecto →\n\n\n\n← Voltar aos projectos\nRelatório de Stock Negativo\nVS CodePythonExcel\n\nContexto\nO sistema da empresa regista produtos com stock negativo, ou seja, quantidades que não correspondem ao stock real. Cada ocorrência tem de ser analisada e corrigida nos vários locais.\nAntes\nQuando cheguei à empresa, este relatório era preparado manualmente.\nSolução\nDesenvolvi um processo em Python, no VS Code, que lê os dados, classifica cada negativo e gera o relatório em Excel, com um painel principal e a lista de acções.\nResultado\nMenor tempo de resposta na preparação do relatório e um acompanhamento mais organizado das acções.\nLista de acções (action list)\nCada negativo fica classificado como Zero, Ajuste ou Transferência, e é acompanhado como novo, remanescente ou resolvido.\nIndicadores\n\n\n\n\nKPI\nSignificado\n\n\nItems Checked\nTotal de produtos/códigos de barras analisados\n\n\nNegative Occurrences\nTotal de ocorrências negativas nos diferentes locais\n\n\nPrimary Remarks\nPrincipal ocorrência negativa atribuída ao produto\n\n\nSecondary Remarks\nNegativos adicionais do mesmo produto noutros locais\n\n\nAccounted For\nTotal de negativos reconciliados pelo sistema\n\n\nDifference\nControlo de reconciliação (deve ser 0)\n\n\nZero\nNegativo dentro da regra definida para zeroing\n\n\nAdjustment\nNegativo que requer correcção ou ajuste\n\n\nTransfer\nPossível cobertura com stock disponível noutro local\n\n\nNew Negative\nProblema novo, que não constava do relatório anterior\n\n\nRemaining\nProblema do relatório anterior que continua\n\n\nResolved\nProblema anterior que deixou de ser negativo\n\n\n\n\n\n\n\n← Voltar aos projectos\nEstudo de Literacia e Numeracia, Gaza\nKoBoToolboxExcelPower BIRSPSS\n\n300meta de inquéritos305alcançados102%de realização\nContexto\nEstudo comparativo entre dois grupos de crianças na província de Gaza: um grupo de controlo, que não recebeu formação antes de entrar na 1.ª classe, e um grupo de intervenção, que a recebeu. O objectivo era medir os níveis de literacia e numeracia das crianças. Estudo de base (SCIT) realizado com a Save the Children e a Universidade Pedagógica, nos distritos de Chongoene, Limpopo e Manjacaze.\nO meu papel\nSupervisor de dados de campo e qualidade de dados: acompanhei 10 inquiridores em três distritos e verifiquei a completude e a consistência dos dados recolhidos.\nSolução\nOs dados foram recolhidos com o KoBoToolbox e tratados em Excel e Power BI, onde construí os painéis de acompanhamento diário (meta e alcançado por distrito e escola) e de controlo da qualidade da recolha. A análise e a interpretação dos dados foram feitas em R e SPSS.\nResultado\nA meta de 300 inquéritos foi atingida (305, ou 102%), com acompanhamento diário do progresso por distrito.\nPerfil dos alunos\nUm segundo painel caracteriza a amostra: sexo, relação com o cuidador, crianças com e sem necessidades educativas especiais, línguas faladas e distribuição da amostra por escola e turma.\n\n\n\n\n← Voltar aos projectos\nPainel de Monitoria do Inquérito Educacional e Social, Nampula\nExcelPower BI\n\n355famílias abrangidas349crianças inquiridas97,46%de inquiridos\nContexto\nInquérito de monitoria educacional e social a famílias de três comunidades da província de Nampula (Angoche, Meconta e Liupo), realizado no âmbito de uma avaliação de impacto, com a Save the Children e a UEM.\nRecolha de dados\nOs dados foram recolhidos de forma remota e presencial. Comparei os dois conjuntos para identificar inconsistências e avaliar a fiabilidade das respostas.\nSolução\nOrganizei e validei os dados em Excel e construí um painel em Power BI com filtros por comunidade, sexo, ano de nascimento, classe frequentada e relação com a criança.\nO que o painel mostra\nCobertura por comunidade e por escola, frequência escolar e repetência, crianças com dificuldades, famílias sem acesso a tecnologias e taxas de literacia e numeracia.\n\n\n\n← Voltar aos projectos\nPainel Semanal de Ajustes de Stock\nExcelPower BI\n\nContexto\nRelatório semanal do Group VIP SPAR que analisa os ajustes de stock (quantidades) nas lojas e quanto se perdeu com eles.\nAnálise\nO valor é separado por tipo de ajuste: ajuste positivo, ajuste negativo, Set to Zero e sem ajuste. Das perdas, analisam-se com mais profundidade as causas Shrinkage (quebras) e Theft (furto).\nSolução\nTratei a base e construí as fórmulas de análise em Excel, e criei a visualização em Power BI: perda total, perda em percentagem das vendas e do stock contado, e artigos com perda, com o detalhe por loja, departamento e produto.\nEstrutura\nTrês páginas: visão geral, ajustes de stock e revisão de produtos. Os filtros permitem escolher o período, a loja, o tipo de ajuste e o motivo do ajuste.\nUtilização\nApoia a identificação das lojas e dos produtos com mais perdas e a decisão sobre acções correctivas."
+  },
+  {
+    "objectID": "projectos.html#meteumaputo",
+    "href": "projectos.html#meteumaputo",
+    "title": "Projectos",
+    "section": "",
+    "text": "Problema: (que pergunta quis responder?)\nDados: (fonte e período)\nO que fiz: (métodos e ferramentas)\nResultado: (um gráfico e a principal conclusão)"
+  },
+  {
+    "objectID": "en.html",
+    "href": "en.html",
+    "title": "GAIO COTANE JOÃO MAGAIA",
+    "section": "",
+    "text": "I am a Data Analyst and Statistics professional with four years of experience working with operational, project, survey and research data. I focus on understanding the problem behind the data, improving data quality and turning information into practical insights for better decisions.\nMy experience covers data management, statistical analysis, monitoring and evaluation, survey design, field data quality, inventory adjustments, production process monitoring, dashboard development and analytical reporting. I have worked with multidisciplinary teams in humanitarian, development, academic and operational environments, supporting both technical analysis and day-to-day decision-making.\nI use Excel, Power BI, Python, R, SPSS and basic SQL to extract, transform and process data, analyse and interpret it, and communicate findings clearly. I am currently completing a Bachelor’s Degree in Statistics at Eduardo Mondlane University and continue to develop my skills in data science, automation and business intelligence.\nI am analytical, organised and curious about how data can improve processes, reveal patterns and support more efficient solutions."
+  },
+  {
+    "objectID": "en.html#skills",
+    "href": "en.html#skills",
+    "title": "Gaio Magaia",
+    "section": "Skills",
+    "text": "Skills\n\nLanguages and tools: R, Python, Excel, Power BI, SPSS, SQL (basic)\nAnalysis: data validation and quality control, discrepancy analysis, indicator monitoring\nOutputs: dashboards and reports"
+  },
+  {
+    "objectID": "en.html#perfil-profissional",
+    "href": "en.html#perfil-profissional",
+    "title": "Gaio Cotane João Magaia",
+    "section": "",
+    "text": "Sou Analista de Dados e profissional de Estatística, com quatro anos de experiência a transformar dados operacionais, de projectos e de inquéritos em informação clara para a tomada de decisões. O meu trabalho centra-se na qualidade dos dados, organização de bases de dados, análise estatística, dashboards e relatórios operacionais.\nTrabalho com Excel, Power BI, Python, R, SPSS e noções de SQL. Tenho experiência na identificação de discrepâncias, monitoria de indicadores, melhoria de fluxos de dados e comunicação de resultados a equipas técnicas e não técnicas.\nEstou a concluir a Licenciatura em Estatística na Universidade Eduardo Mondlane. Sou analítico, organizado e motivado por problemas práticos em que os dados podem melhorar processos e resultados."
+  },
+  {
+    "objectID": "en.html#competências-principais",
+    "href": "en.html#competências-principais",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Competências principais",
+    "text": "Competências principais\n\nAnálise de dados: análise estatística, de tendências e de discrepâncias, monitoria de KPI\nGestão de dados: limpeza, validação, organização de bases de dados e garantia de qualidade\nBusiness Intelligence: dashboards em Power BI, relatórios em Excel e visualização de dados\nProgramação: Python, R e noções de SQL\nRecolha de dados: KoBoToolbox, KoBoCollect, Google Forms e Lemi Survey\nRelatórios: relatórios operacionais, sínteses analíticas e conclusões baseadas em evidências"
+  },
+  {
+    "objectID": "en.html#trabalhos-em-destaque",
+    "href": "en.html#trabalhos-em-destaque",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Trabalhos em destaque",
+    "text": "Trabalhos em destaque\n\nMonitoria de inventário e ajustes de stock\nAnálise de ajustes de stock, quantidades negativas e discrepâncias recorrentes. Uso de Excel e Python para comparar registos, identificar padrões e apoiar decisões de inventário.\n\n\nQualidade e monitoria de dados de campo\nApoio à recolha de dados no terreno, controlo de qualidade, monitoria de indicadores e desenvolvimento de dashboards para a Save the Children e a Universidade Pedagógica.\n\n\nAnálise de dados para avaliação de impacto\nOrganização e análise de dados de uma avaliação de resultados de literacia e numeracia. Apoio à validação, verificação de consistência, dashboards e relatórios."
+  },
+  {
+    "objectID": "en.html#foco-actual",
+    "href": "en.html#foco-actual",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Foco actual",
+    "text": "Foco actual\nEstou a construir o meu portfólio em torno de análise operacional, qualidade de dados, business intelligence e soluções práticas com Python, SQL, Excel e Power BI."
+  },
+  {
+    "objectID": "en.html#contacto",
+    "href": "en.html#contacto",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Contacto",
+    "text": "Contacto\nEstou aberto a oportunidades em Análise de Dados, Business Intelligence, Operações de Dados, Monitoria e Avaliação e Gestão de Bases de Dados.\nEnvie-me um email para falarmos sobre um projecto ou oportunidade."
+  },
+  {
+    "objectID": "en.html#professional-profile",
+    "href": "en.html#professional-profile",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Professional Profile",
+    "text": "Professional Profile\nI am a Data Analyst and Statistics professional with four years of experience turning operational, project and survey data into clear insights for decision-making. My work focuses on data quality, database organisation, statistical analysis, dashboards and operational reporting.\nI work with Excel, Power BI, Python, R, SPSS and basic SQL. I have experience identifying discrepancies, monitoring indicators, improving data workflows and communicating findings to technical and non-technical teams.\nCurrently completing a Bachelor’s Degree in Statistics at Eduardo Mondlane University, I am analytical, organised and motivated by practical problems where data can improve processes and results."
+  },
+  {
+    "objectID": "en.html#core-skills",
+    "href": "en.html#core-skills",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Core Skills",
+    "text": "Core Skills\n\nData Analysis: Statistical analysis, trend analysis, discrepancy analysis and KPI monitoring\nData Management: Data cleaning, validation, database organisation and quality assurance\nBusiness Intelligence: Power BI dashboards, Excel reporting and data visualisation\nProgramming: Python, R, SPSS and basic SQL\nData Collection: KoBoToolbox, KoBoCollect, Google Forms and Lemi Survey\nReporting: Operational reports, analytical summaries and evidence-based insights"
+  },
+  {
+    "objectID": "en.html#featured-work",
+    "href": "en.html#featured-work",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Featured Work",
+    "text": "Featured Work\n\nInventory Monitoring and Stock Adjustment Reporting\nAnalysing stock adjustments, negative quantities and recurring discrepancies. Using Excel and Python to compare records, identify patterns and support inventory decisions.\n\n\nField Data Quality and Monitoring\nSupporting field data collection, quality checks, indicator monitoring and dashboard development for Save the Children and the Pedagogical University.\n\n\nImpact Evaluation Data Analysis\nOrganising and analysing data for an evaluation of literacy and numeracy outcomes. Supporting data validation, consistency checks, dashboards and reporting."
+  },
+  {
+    "objectID": "en.html#current-focus",
+    "href": "en.html#current-focus",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Current Focus",
+    "text": "Current Focus\nUsing data to support better operational decisions, improve processes and identify opportunities for greater efficiency. My work focuses on understanding problems, finding patterns, monitoring performance and translating evidence into practical recommendations for teams and managers.\n\nOperational Data Analysis\nSupport inventory operations by monitoring negative stock balances and adjusted quantities. Analyse discrepancies, identify recurring patterns and organise information to support corrective actions and operational decisions.\n\n\nData Management and Research\nPrepare, organise and validate datasets for research and operational activities. Analyse quantitative information, maintain structured records and translate results into clear findings.\n\n\nMonitoring, Evaluation and Field Data\nSupport data collection, field-team coordination, indicator monitoring and data-quality checks. Identify missing or inconsistent records and help teams improve the reliability of their information.\n\n\nReporting and Decision Support\nPrepare concise summaries, dashboards and analytical reports that help teams understand performance, follow up on activities and make evidence-based decisions."
+  },
+  {
+    "objectID": "en.html#contact",
+    "href": "en.html#contact",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Contact",
+    "text": "Contact\nI am open to opportunities in Data Analytics, Business Intelligence, Data Operations, Monitoring and Evaluation, and Database Management.\nEmail: Contact me by email\nPhone: +258 87 247 9799"
+  },
+  {
+    "objectID": "en.html#selected-projects",
+    "href": "en.html#selected-projects",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Selected Projects",
+    "text": "Selected Projects\n\nInventory Monitoring and Stock Adjustment Reporting\nAnalysing stock adjustments, negative quantities and recurring discrepancies. Using Excel and Python to compare records, identify patterns and support inventory decisions.\n\n\nField Data Quality and Monitoring\nSupporting field data collection, quality checks, indicator monitoring and dashboard development for Save the Children and the Pedagogical University.\n\n\nImpact Evaluation Data Analysis\nOrganising and analysing data for an evaluation of literacy and numeracy outcomes. Supporting data validation, consistency checks, dashboards and reporting."
+  },
+  {
+    "objectID": "en.html#current-focus-1",
+    "href": "en.html#current-focus-1",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Current Focus",
+    "text": "Current Focus\nUsing data to support better operational decisions, improve processes and identify opportunities for greater efficiency. My work focuses on understanding problems, finding patterns, monitoring performance and translating evidence into practical recommendations for teams and managers."
+  },
+  {
+    "objectID": "en.html#areas-of-work",
+    "href": "en.html#areas-of-work",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Areas of Work",
+    "text": "Areas of Work"
+  },
+  {
+    "objectID": "en.html#professional-perspective",
+    "href": "en.html#professional-perspective",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Professional Perspective",
+    "text": "Professional Perspective\nI work across different data contexts, from operational performance and inventory, research , field monitoring and evaluation. My focus is not only on analysing information, understanding the problem behind the data and turning findings into practical actions."
+  },
+  {
+    "objectID": "index.html#perfil-profissional",
+    "href": "index.html#perfil-profissional",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Perfil profissional",
+    "text": "Perfil profissional\nSou Analista de Dados e profissional de Estatística, com quatro anos de experiência na transformação de dados operacionais, de projectos e de inquéritos em informação útil para a tomada de decisões. O meu trabalho centra-se na qualidade dos dados, organização de bases de dados, análise estatística, acompanhamento do desempenho e elaboração de relatórios.\nTenho experiência na identificação de discrepâncias, monitoria de indicadores, melhoria de fluxos de dados e comunicação de resultados a equipas técnicas e não técnicas. Trabalho com Excel, Power BI, Python, R, SPSS e noções de SQL.\nActualmente, encontro-me em fase de conclusão da Licenciatura em Estatística pela Universidade Eduardo Mondlane. Sou analítico, organizado e orientado para a resolução de problemas através de dados."
+  },
+  {
+    "objectID": "index.html#competências-principais",
+    "href": "index.html#competências-principais",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Competências principais",
+    "text": "Competências principais\n\nAnálise de dados: Análise estatística, análise de tendências, análise de discrepâncias e monitoria de indicadores\nGestão de dados: Limpeza, validação, organização de bases de dados e garantia da qualidade da informação\nBusiness Intelligence: Dashboards, relatórios em Excel e visualização de dados\nProgramação: Python, R, SPSS e noções de SQL\nRecolha de dados: KoBoToolbox, KoBoCollect, Google Forms e Lemi Survey\nRelatórios: Relatórios operacionais, sínteses analíticas e informação baseada em evidências"
+  },
+  {
+    "objectID": "index.html#áreas-de-actuação",
+    "href": "index.html#áreas-de-actuação",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Áreas de actuação",
+    "text": "Áreas de actuação\n\nAnálise de dados operacionais\nApoio à operacionalização de inventários através da monitoria de stocks negativos e quantidades ajustadas. Analiso discrepâncias, identifico padrões recorrentes e organizo a informação para apoiar acções correctivas e decisões operacionais.\n\n\nGestão de dados e investigação\nPreparo, organizo e valido bases de dados para actividades de investigação e operações. Analiso informação quantitativa, mantenho registos estruturados e transformo resultados em conclusões claras.\n\n\nMonitoria, avaliação e dados de campo\nApoio a recolha de dados, coordenação de equipas de campo, monitoria de indicadores e verificação da qualidade da informação. Identifico dados omissos ou inconsistentes e apoio as equipas na melhoria da fiabilidade dos seus registos.\n\n\nRelatórios e apoio à decisão\nElaboro sínteses, dashboards e relatórios analíticos que ajudam as equipas a compreender o desempenho, acompanhar actividades e tomar decisões baseadas em evidências."
+  },
+  {
+    "objectID": "index.html#perspectiva-profissional",
+    "href": "index.html#perspectiva-profissional",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Perspectiva profissional",
+    "text": "Perspectiva profissional\nTrabalho com dados em diferentes contextos, incluindo operações, inventários, investigação, monitoria e avaliação. O meu foco não é apenas analisar informação, mas também compreender os problemas por detrás dos dados e transformar os resultados em acções práticas."
+  },
+  {
+    "objectID": "index.html#foco-actual",
+    "href": "index.html#foco-actual",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Foco actual",
+    "text": "Foco actual\nUtilizar dados para apoiar melhores decisões operacionais, melhorar processos e identificar oportunidades de maior eficiência. Procuro compreender problemas, reconhecer padrões, acompanhar o desempenho e apresentar recomendações úteis para equipas e gestores."
+  },
+  {
+    "objectID": "index.html#sobre-mim",
+    "href": "index.html#sobre-mim",
+    "title": "Gaio Cotane João Magaia",
+    "section": "",
+    "text": "Sou Analista de Dados e profissional de Estatística, com quatro anos de experiência com dados operacionais, de projectos, de inquéritos e de investigação. Procuro compreender o problema por trás dos dados, melhorar a sua qualidade e transformar informação em conclusões práticas para melhores decisões.\nA minha experiência abrange gestão de dados, análise estatística, monitoria e avaliação, elaboração de inquéritos, qualidade de dados de campo, ajustes de inventário, monitoria de processos de produção, dashboards e relatórios analíticos. Trabalhei com equipas multidisciplinares em ambientes humanitários, de desenvolvimento, académicos e operacionais, apoiando a análise técnica e as decisões do dia-a-dia.\nUso Excel, Power BI, Python, R, SPSS e noções de SQL para extrair, transformar e processar dados, analisá-los e interpretá-los, e comunicar os resultados com clareza. Estou a concluir a Licenciatura em Estatística na Universidade Eduardo Mondlane e continuo a desenvolver competências em ciência de dados, automação e business intelligence.\nSou analítico, organizado e curioso sobre como os dados podem melhorar processos, revelar padrões e apoiar soluções mais eficientes."
+  },
+  {
+    "objectID": "en.html#about-me",
+    "href": "en.html#about-me",
+    "title": "GAIO COTANE JOÃO MAGAIA",
+    "section": "",
+    "text": "I am a Data Analyst and Statistics professional with four years of experience working with operational, project, survey and research data. I focus on understanding the problem behind the data, improving data quality and turning information into practical insights for better decisions.\nMy experience covers data management, statistical analysis, monitoring and evaluation, survey design, field data quality, inventory adjustments, production process monitoring, dashboard development and analytical reporting. I have worked with multidisciplinary teams in humanitarian, development, academic and operational environments, supporting both technical analysis and day-to-day decision-making.\nI use Excel, Power BI, Python, R, SPSS and basic SQL to extract, transform and process data, analyse and interpret it, and communicate findings clearly. I am currently completing a Bachelor’s Degree in Statistics at Eduardo Mondlane University and continue to develop my skills in data science, automation and business intelligence.\nI am analytical, organised and curious about how data can improve processes, reveal patterns and support more efficient solutions."
+  },
+  {
+    "objectID": "en.html#about-me-1",
+    "href": "en.html#about-me-1",
+    "title": "GAIO COTANE JOÃO MAGAIA",
+    "section": "About Me",
+    "text": "About Me\nHi, I’m Gaio.\nI am a Data Analyst and Statistics professional with four years of experience working with operational, project, survey and research data. I focus on understanding the problem behind the data, improving data quality and turning information into practical insights for better decisions.\nMy experience covers data management, statistical analysis, monitoring and evaluation, field data quality, inventory adjustments, dashboard development and analytical reporting. I have worked with multidisciplinary teams in humanitarian, development, academic and operational environments, supporting both technical analysis and day-to-day decision-making.\nI use Excel, Power BI, Python, R, SPSS and basic SQL to clean, analyse and communicate data. I am currently completing a Bachelor’s Degree in Statistics at Eduardo Mondlane University and continue to develop my skills in data science, automation and business intelligence.\nI am analytical, organised and curious about how data can improve processes, reveal patterns and support more efficient solutions."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Skills",
+    "text": "Skills\n\nExcel, Power BI, Python, R, SPSS e SQL (noções)\nQualidade de dados, análise estatística e dashboards"
+  },
+  {
+    "objectID": "index.html#experiencia",
+    "href": "index.html#experiencia",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Experiência",
+    "text": "Experiência\n\nRecolha e qualidade de dados de campo (Save the Children e Universidade Pedagógica)\nAnálise de dados para avaliação de impacto\nMonitoria de inventário e ajustes de stock"
+  },
+  {
+    "objectID": "index.html#formacao",
+    "href": "index.html#formacao",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Formação",
+    "text": "Formação\n\nLicenciatura em Estatística, Universidade Eduardo Mondlane (em conclusão)"
+  },
+  {
+    "objectID": "index.html#contactos",
+    "href": "index.html#contactos",
+    "title": "Gaio Cotane João Magaia",
+    "section": "Contactos",
+    "text": "Contactos\n\ncotanegayo@gmail.com"
+  },
+  {
+    "objectID": "skills.html",
+    "href": "skills.html",
+    "title": "Competências",
+    "section": "",
+    "text": "Análise de dadosPythonRSPSSExcelAnálise estatística e de tendênciasApoio à decisão com evidências\nGestão de dadosExcelSQLAPILimpeza, validação e harmonizaçãoControlo de qualidade e consistência\nInquéritos e recolhaKoBoToolboxKoBoCollectGoogle FormsLemi SurveyQuestionários e capacitação de inquiridoresFluxo do questionário à análise\nM&A e investigaçãoSPSSExcelRDefinição e seguimento de indicadoresAnálise de dados de impacto\nAnálise operacionalExcelPythonERPAjustes de stock e inventárioSeguimento de acções correctivas\nVisualização e relatóriosPower BIExcelDashboards e relatórios analíticosConclusões para equipas não técnicas"
+  },
+  {
+    "objectID": "contactos.html",
+    "href": "contactos.html",
+    "title": "Contactos",
+    "section": "",
+    "text": "cotanegayo@gmail.com\nLinkedIn\nGitHub"
+  },
+  {
+    "objectID": "contact-en.html",
+    "href": "contact-en.html",
+    "title": "Contact",
+    "section": "",
+    "text": "cotanegayo@gmail.com\nLinkedIn\nGitHub"
+  },
+  {
+    "objectID": "skills-en.html",
+    "href": "skills-en.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Negative Stock ReportAutomation and corrective action listFrom a manual process to an automated Python report with an Excel dashboard.VS CodePythonExcelView project →\nWeekly Stock Adjustment DashboardGroup VIP SPAR · CurrentWeekly analysis of losses by adjustment type, with a focus on Shrinkage and Theft.ExcelPower BIView project →\nEducation and Social Survey Monitoring Dashboard, NampulaSave the Children and UEM · 2023 – 2025Remote and in-person data, validated and presented in a dashboard.ExcelPower BIView project →\nLiteracy and Numeracy Study, GazaSave the Children and Pedagogical University · Oct 2025 – Feb 2026Comparative study of a control and an intervention group, with daily tracking of data collection.KoBoToolboxExcelPower BIRSPSSView project →\n\n\n\n← Back to projects\nNegative Stock Report\nVS CodePythonExcel\n\nContext\nThe company system records products with negative stock, meaning quantities that do not match real stock. Each occurrence must be analysed and corrected across locations.\nBefore\nWhen I joined the company, this report was prepared manually.\nSolution\nI built a Python process, in VS Code, that reads the data, classifies each negative and generates the Excel report, with a main dashboard and the action list.\nResult\nShorter response time in preparing the report and better organised follow-up of actions.\nAction list\nEach negative is classified as Zero, Adjustment or Transfer, and tracked as new, remaining or resolved.\nIndicators\n\n\n\n\nKPI\nMeaning\n\n\nItems Checked\nTotal products/barcodes analysed\n\n\nNegative Occurrences\nTotal negative occurrences across locations\n\n\nPrimary Remarks\nMain negative occurrence assigned to the product\n\n\nSecondary Remarks\nAdditional negatives of the same product in other locations\n\n\nAccounted For\nTotal negatives reconciled by the system\n\n\nDifference\nReconciliation control (should be 0)\n\n\nZero\nNegative within the defined zeroing rule\n\n\nAdjustment\nNegative that requires correction or adjustment\n\n\nTransfer\nPossible coverage from stock available in another location\n\n\nNew Negative\nNew issue, not in the previous report\n\n\nRemaining\nIssue from the previous report that continues\n\n\nResolved\nPrevious issue that is no longer negative\n\n\n\n\n\n\n\n← Back to projects\nLiteracy and Numeracy Study, Gaza\nKoBoToolboxExcelPower BIRSPSS\n\n300survey target305achieved102%achievement\nContext\nA comparative study of two groups of children in Gaza province: a control group, which received no training before entering Grade 1, and an intervention group, which did. The aim was to measure the children's literacy and numeracy levels. Baseline study (SCIT) carried out with Save the Children and the Pedagogical University, in the districts of Chongoene, Limpopo and Manjacaze.\nMy role\nField data supervisor and data quality: I supported 10 enumerators across three districts and checked the completeness and consistency of the data collected.\nSolution\nData were collected with KoBoToolbox and processed in Excel and Power BI, where I built the daily progress dashboards (target and achieved by district and school) and the data-collection quality control. Data analysis and interpretation were done in R and SPSS.\nResult\nThe target of 300 surveys was reached (305, or 102%), with daily progress tracking by district.\nStudent profile\nA second dashboard characterises the sample: sex, relationship to the caregiver, children with and without special educational needs, languages spoken, and sample distribution by school and class.\n\n\n\n\n← Back to projects\nEducation and Social Survey Monitoring Dashboard, Nampula\nExcelPower BI\n\n355families reached349children surveyed97.46%surveyed\nContext\nEducation and social monitoring survey of families in three communities of Nampula province (Angoche, Meconta and Liupo), carried out as part of an impact evaluation with Save the Children and UEM.\nData collection\nData were collected remotely and in person. I compared the two datasets to identify inconsistencies and assess the reliability of responses.\nSolution\nI organised and validated the data in Excel and built a Power BI dashboard with filters by community, sex, year of birth, grade attended and relationship to the child.\nWhat the dashboard shows\nCoverage by community and school, school attendance and repetition, children with difficulties, families without access to technology, and literacy and numeracy rates.\n\n\n\n← Back to projects\nWeekly Stock Adjustment Dashboard\nExcelPower BI\n\nContext\nA weekly report for Group VIP SPAR that analyses stock adjustments (quantities) across stores and how much was lost through them.\nAnalysis\nThe value is split by adjustment type: positive adjustment, negative adjustment, Set to Zero and no adjustment. Of the losses, Shrinkage and Theft are analysed in more depth.\nSolution\nI prepared the data and built the analysis formulas in Excel, and created the visualisation in Power BI: total loss, loss as a percentage of sales and of counted stock, and items with loss, with detail by store, department and product.\nStructure\nThree pages: overview, stock adjustments and products review. Filters let the user choose the period, store, adjustment type and reason for adjustment.\nUse\nIt supports identifying the stores and products with the highest losses and deciding on corrective actions."
+  },
+  {
+    "objectID": "skills-en.html#skills",
+    "href": "skills-en.html#skills",
+    "title": "Statistics | Data Analyst | M&E | Business Intelligence",
+    "section": "",
+    "text": "Exploratory and statistical analysis\nTrend and pattern identification\nDiscrepancy and root-cause analysis\nKPI and performance monitoring\nEvidence-based decision support\n\n\n\n\n\nManagement and organisation of survey and project databases\nData cleaning, validation and harmonisation\nData quality control and consistency checks\nData documentation and preparation for analysis\nData extraction via API (basic)\n\n\n\n\n\nQuestionnaire and data collection tool design\nData collection with KoBoToolbox, KoBoCollect, Google Forms and Lemi Survey\nData quality monitoring dashboards for field data\nData workflow from questionnaire to analysis\nEnumerator training on questionnaire use and data collection tools\n\n\n\n\n\nIndicator definition and tracking\nSurvey and field data management\nMonitoring and evaluation support\nImpact evaluation data analysis\nResearch data preparation\nQuantitative data interpretation\n\n\n\n\n\nStock adjustment analysis\nOperational performance reporting\nProcess monitoring and improvement\nInventory data analysis\nCorrective-action follow-up\nReporting for management decisions\nUse of ERP systems to query and analyse sales and stock data\n\n\n\n\n\nDashboard development\nData summaries and analytical reports\nPerformance tracking\nClear communication of technical findings\nPresentation of insights to technical and non-technical teams"
+  },
+  {
+    "objectID": "experiencia.html",
+    "href": "experiencia.html",
+    "title": "Experiência",
+    "section": "",
+    "text": "ATUALGroup VIP SPARAnalista de Dados / Apoio a Dados de Inventário · ActualRegisto e actualização de produtos, promoções e embalagensConsistência de produtos; análise de ajustes e stock negativoApoio a inventários e verificação de registos nas lojasExcelPower BIVS Code\nSave the Children e Universidade Pedagógica, GazaSupervisor de Dados de Campo / Qualidade de Dados · Out 2025 – Fev 2026Verificação de completude e consistência; seguimento de falhasKoBoToolbox integrado com Power BI para monitorar a qualidadeAnálise e interpretação de dados em SPSS e RSupervisão de 10 inquiridores em três distritosKoBoToolboxPower BISPSSRExcel\nAvaliação Final do ERDAP, MAEFP e GIZAnalista de Dados / M&A · Consultoria de 45 diasQuestionário construído no KoBoToolbox e formação de recolectoresLimpeza, validação e análise estatísticaIndicadores e relatórios analíticosKoBoToolboxExcelPower BI\nProjecto ReAL, Save the Children e FACED-UEMAnalista de Dados · 2023 – 2025Análise de dados de inquéritos para avaliação de impactoComparação de dados remotos e presenciaisControlo de qualidade, dashboards e relatóriosExcelPower BI\nUniversidade Eduardo MondlaneAssistente de Investigação · Abr 2025 – Mar 2026Preparação de dados para investigação de doutoramentoApoio à análise e interpretação de resultadosRSPSSExcel\nSociedade & Territórios / Projecto TotalEnergiesConsultor de Dados · Mar – Jun 2025Recolha de dados em zonas de pouca conectividadeDashboards de acompanhamento da recolhaCoordenação com equipas de campoExcelPower BI\nUNAC MoçambiqueAnalista de Inquéritos e Digitador de Dados · Dez 2022 – Jan 2023Revisão de questionários e introdução de dadosVerificação de completude e consistênciaExcelPlataforma da empresa"
+  },
+  {
+    "objectID": "experience-en.html",
+    "href": "experience-en.html",
+    "title": "Experience",
+    "section": "",
+    "text": "CURRENTGroup VIP SPARData Analyst / Inventory Data Support · CurrentEntered and updated product, promotion and pack recordsChecked product consistency; analysed stock adjustment and negative-stock reportsSupported inventory and stock-record checks across storesExcelPower BIVS Code\nSave the Children and Pedagogical University, GazaField Data Supervisor / Data Quality · Oct 2025 – Feb 2026Checked completeness and consistency; followed up on gapsKoBoToolbox integrated with Power BI to monitor collection qualityData analysis and interpretation in SPSS and RSupervised 10 enumerators in three districtsKoBoToolboxPower BISPSSRExcel\nFinal Evaluation of ERDAP, MAEFP and GIZData Analyst / M&E · 45-day assignmentBuilt the questionnaire in KoBoToolbox and trained data collectorsData cleaning, validation and statistical analysisIndicators and analytical reportsKoBoToolboxExcelPower BI\nReAL Project, Save the Children and FACED-UEMData Analyst · 2023 – 2025Survey data analysis for impact evaluationCompared remote and in-person data for reliabilityQuality control, dashboards and reportingExcelPower BI\nEduardo Mondlane UniversityResearch Assistant · Apr 2025 – Mar 2026Prepared datasets for doctoral researchSupported analysis and interpretation of resultsRSPSSExcel\nSociedade & Territórios / TotalEnergies ProjectData Consultant · Mar – Jun 2025Data collection in low-connectivity areasDashboards to monitor collection progressCoordination with field teamsExcelPower BI\nUNAC MozambiqueSurvey Analyst and Data Entry Clerk · Dec 2022 – Jan 2023Questionnaire review and data entryCompleteness and consistency checksExcelInternal platform"
+  },
+  {
+    "objectID": "education-en.html",
+    "href": "education-en.html",
+    "title": "Education",
+    "section": "",
+    "text": "IN PROGRESSEduardo Mondlane University (UEM)Bachelor's Degree in Statistics\nBachelor's degree in Statistics, currently being completed. Core training in statistics and data analysis.\n\nData Science AcademyCertificate in Fundamentals of Data Science and Artificial Intelligence · Sep 2026\nTraining in the fundamentals of data science and artificial intelligence.\n\nYALI Network · Young African Leaders InitiativeCertificate in Foundations of Responsible Leadership for Entrepreneurs · Jan 2026\nProfessional development training in responsible leadership. Certificate of completion, not issued by an academic institution.\n\n\nFundação para o Desenvolvimento Socioeconómico (FDS)Certificate in Project Monitoring and Evaluation · Nov 2025\nTraining in project monitoring and evaluation.\n\nExcel AcademyCertificate in Data Analysis · May 2025\nTraining in data analysis with Excel.\n\nEnergyWorksCertificate in Quality Management, ISO 9001:2015 · Aug 2024\nTraining in quality management under the ISO 9001:2015 standard.\n\nPolitecnico di Milano & UEMCertificate in Cybersecurity · Jul 2024\nTraining in cybersecurity, in partnership between Politecnico di Milano and UEM."
+  },
+  {
+    "objectID": "formacao.html",
+    "href": "formacao.html",
+    "title": "Formação",
+    "section": "",
+    "text": "EM CURSOUniversidade Eduardo Mondlane (UEM)Licenciatura em Estatística\nLicenciatura em Estatística, em fase de conclusão. Formação base em estatística e análise de dados.\n\nData Science AcademyCertificado em Fundamentos de Ciência de Dados e Inteligência Artificial · Set 2026\nFormação nos fundamentos de ciência de dados e inteligência artificial.\n\nYALI Network · Young African Leaders InitiativeCertificado em Fundamentos de Liderança Responsável para Empresários · Jan 2026\nFormação de desenvolvimento profissional em liderança responsável. Certificado de conclusão, não emitido por uma instituição académica.\n\nFundação para o Desenvolvimento Socioeconómico (FDS)Certificado em Monitoria e Avaliação de Projectos · Nov 2025\nFormação em monitoria e avaliação de projectos.\n\nExcel AcademyCertificado em Análise de Dados · Mai 2025\nFormação em análise de dados com Excel.\n\nEnergyWorksCertificado em Gestão da Qualidade, ISO 9001:2015 · Ago 2024\nFormação em gestão da qualidade segundo a norma ISO 9001:2015.\n\nPolitecnico di Milano & UEMCertificado em Cibersegurança · Jul 2024\nFormação em cibersegurança, em parceria entre o Politecnico di Milano e a UEM."
+  },
+  {
+    "objectID": "projects-en.html",
+    "href": "projects-en.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Negative Stock ReportAutomation and corrective action listFrom a manual process to an automated Python report with an Excel dashboard.VS CodePythonExcelView project →\nStock Adjustment DashboardGroup VIP SPAR · CurrentLosses by store, department and product, with filters by period and adjustment type.Power BIExcelView project →\nEducation and Social Survey Monitoring Dashboard, NampulaSave the Children and UEM · 2023 – 2025Remote and in-person data, validated and presented in a dashboard.ExcelPower BIView project →\nDaily Survey Status Dashboard, GazaSave the Children and Pedagogical University · Oct 2025 – Feb 2026Daily monitoring of field data collection, with progress and quality by district.KoBoToolboxPower BISPSSRView project →\n\n\n\n← Back to projects\nNegative Stock Report\nVS CodePythonExcel\n\nContext\nThe company system records products with negative stock, meaning quantities that do not match real stock. Each occurrence must be analysed and corrected across locations.\nBefore\nWhen I joined the company, this report was prepared manually.\nSolution\nI built a Python process, in VS Code, that reads the data, classifies each negative and generates the Excel report, with a main dashboard and the action list.\nResult\nShorter response time in preparing the report and better organised follow-up of actions.\nAction list\nEach negative is classified as Zero, Adjustment or Transfer, and tracked as new, remaining or resolved.\nIndicators\n\n\n\n\nKPI\nMeaning\n\n\nItems Checked\nTotal products/barcodes analysed\n\n\nNegative Occurrences\nTotal negative occurrences across locations\n\n\nPrimary Remarks\nMain negative occurrence assigned to the product\n\n\nSecondary Remarks\nAdditional negatives of the same product in other locations\n\n\nAccounted For\nTotal negatives reconciled by the system\n\n\nDifference\nReconciliation control (should be 0)\n\n\nZero\nNegative within the defined zeroing rule\n\n\nAdjustment\nNegative that requires correction or adjustment\n\n\nTransfer\nPossible coverage from stock available in another location\n\n\nNew Negative\nNew issue, not in the previous report\n\n\nRemaining\nIssue from the previous report that continues\n\n\nResolved\nPrevious issue that is no longer negative\n\n\n\n\n\n\n\n← Back to projects\nEducation and Social Survey Monitoring Dashboard, Nampula\nExcelPower BI\n\n355families reached349children surveyed97.46%surveyed\nContext\nEducation and social monitoring survey of families in three communities of Nampula province (Angoche, Meconta and Liupo), carried out as part of an impact evaluation with Save the Children and UEM.\nData collection\nData were collected remotely and in person. I compared the two datasets to identify inconsistencies and assess the reliability of responses.\nSolution\nI organised and validated the data in Excel and built a Power BI dashboard with filters by community, sex, year of birth, grade attended and relationship to the child.\nWhat the dashboard shows\nCoverage by community and school, school attendance and repetition, children with difficulties, families without access to technology, and literacy and numeracy rates."
+  }
+]

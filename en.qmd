@@ -1,0 +1,27 @@
+---
+title: "GAIO COTANE JOÃO MAGAIA"
+subtitle: "Statistics | Data Analyst | M&A | Business Intelligence"
+lang: en
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://linkedin.com/in/gaio-magaia-4169251b1"
+    - icon: github
+      text: GitHub
+      href: "https://github.com/Khotane"
+    - icon: envelope
+      text: Email
+      href: "mailto:cotanegayo@gmail.com"
+---
+
+## About Me
+
+I am a Data Analyst and Statistics professional with four years of experience working with operational, project, survey and research data. I focus on understanding the problem behind the data, improving data quality and turning information into practical insights for better decisions.
+
+My experience covers data management, statistical analysis, monitoring and evaluation, survey design, field data quality, inventory adjustments, production process monitoring, dashboard development and analytical reporting. I have worked with multidisciplinary teams in humanitarian, development, academic and operational environments, supporting both technical analysis and day-to-day decision-making.
+
+I use Excel, Power BI, Python, R, SPSS and basic SQL to extract, transform and process data, analyse and interpret it, and communicate findings clearly. I am currently completing a Bachelor's Degree in Statistics at Eduardo Mondlane University and continue to develop my skills in data science, automation and business intelligence.
+
+I am analytical, organised and curious about how data can improve processes, reveal patterns and support more efficient solutions.
