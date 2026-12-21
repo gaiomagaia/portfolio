@@ -1,0 +1,242 @@
+/* ===== Animação de entrada ===== */
+#quarto-content {
+  animation: aparecer 1.2s ease-out both;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Cor de destaque (verde) ===== */
+:root {
+  --accent: #19a98f;
+}
+
+.quarto-dark {
+  --accent: #4fe3c1;
+}
+
+/* ===== Skills: cartões ===== */
+.skgrid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 600px) {
+  .skgrid { grid-template-columns: 1fr; }
+}
+
+.sk {
+  border: 1px solid var(--bs-border-color);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 20px;
+}
+.sk .bi {
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+.sk h4 { margin: 8px 0; color: var(--accent); }
+.sk p  { margin: 8px 0 0; }
+
+/* ===== Etiquetas das ferramentas ===== */
+.tags span {
+  display: inline-block;
+  font-size: 0.75rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 20px;
+  padding: 2px 10px;
+  margin: 0 6px 6px 0;
+}
+
+.tags .excel    { background: #1d6f42; color: #fff; border-color: #1d6f42; }
+.tags .powerbi  { background: #f2c811; color: #222; border-color: #f2c811; }
+.tags .vscode   { background: #007acc; color: #fff; border-color: #007acc; }
+.tags .kobo     { background: #00a3a1; color: #fff; border-color: #00a3a1; }
+.tags .spss     { background: #7b5ea7; color: #fff; border-color: #7b5ea7; }
+.tags .r        { background: #276dc3; color: #fff; border-color: #276dc3; }
+.tags .platform { background: #6c757d; color: #fff; border-color: #6c757d; }
+
+.tags .python   { background: #3776ab; color: #fff; border-color: #3776ab; }
+.tags .sql      { background: #c26a00; color: #fff; border-color: #c26a00; }
+.tags .api      { background: #6c757d; color: #fff; border-color: #6c757d; }
+.tags .erp      { background: #6c757d; color: #fff; border-color: #6c757d; }
+.tags .forms    { background: #7248b6; color: #fff; border-color: #7248b6; }
+.tags .lemi     { background: #d9534f; color: #fff; border-color: #d9534f; }
+/* ===== Experiência: cartões em blocos de dois ===== */
+.expgrid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 800px) {
+  .expgrid { grid-template-columns: 1fr; }
+}
+
+.exp {
+  position: relative;
+  border: 1px solid var(--bs-border-color);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.exp h3 { margin: 0; }
+
+.exp .cargo {
+  color: var(--accent);
+  font-weight: 600;
+  margin: 4px 0 12px;
+}
+
+.badge-atual {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 2px 10px;
+}
+
+.checks {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.checks li::before {
+  content: "✓";
+  color: var(--accent);
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+/* ===== Projectos: lista e detalhe ===== */
+[hidden] { display: none !important; }
+
+a.clicavel {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+a.clicavel:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+a.clicavel .mais {
+  color: var(--accent);
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.projeto { animation: aparecer 0.7s ease-out both; }
+
+.projeto h2 { margin-top: 0; }
+.projeto h4 { color: var(--accent); margin-top: 24px; }
+
+.voltar {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 16px;
+}
+
+.shot {
+  max-width: 100%;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 12px;
+  margin: 12px 0;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.kpis div {
+  border: 1px solid var(--bs-border-color);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.kpis b { display: block; font-size: 1.6rem; color: var(--accent); }
+
+/* ===== Projectos: lista horizontal com foto à direita ===== */
+#lista { grid-template-columns: 1fr; }
+
+a.clicavel {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  align-items: center;
+}
+
+a.clicavel .info { flex: 1; }
+
+a.clicavel img {
+  order: 2;
+  width: 45%;
+  height: 260px;
+  object-fit: contain;
+  object-position: top;
+  border-radius: 10px;
+  border: 1px solid var(--bs-border-color);
+  flex-shrink: 0;
+}
+
+@media (max-width: 800px) {
+  a.clicavel { flex-direction: column; align-items: flex-start; }
+  a.clicavel img { order: 0; width: 100%; height: auto; }
+}
+
+/* ===== Formação: cartões com logótipo e certificado ===== */
+.edugrid { align-items: start; }
+
+.edu summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.edu summary::-webkit-details-marker { display: none; }
+
+.edu summary::after {
+  content: "▾";
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.edu[open] summary::after { content: "▴"; }
+
+.edu .logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.edu .cargo { margin-bottom: 0; }
+
+.edu-body {
+  margin-top: 16px;
+  animation: aparecer 0.6s ease-out both;
+}
