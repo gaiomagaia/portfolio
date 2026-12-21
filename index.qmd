@@ -10,7 +10,7 @@ about:
       href: "https://linkedin.com/in/gaio-magaia-4169251b1"
     - icon: github
       text: GitHub
-      href: "https://github.com/Khotane"
+      href: "https://github.com/gaiomagaia"
     - icon: envelope
       text: Email
       href: "mailto:cotanegayo@gmail.com"
