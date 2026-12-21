@@ -8,10 +8,10 @@ page-layout: full
 <p class="convite">Estou aberto a novos desafios e propostas profissionais em análise de dados, business intelligence e monitoria e avaliação. Vamos conversar!</p>
 
 <div class="expgrid contactos">
-<a class="exp clicavel" href="tel:+258XXXXXXXXX"><i class="bi bi-telephone ico"></i><div><h3>Telefone</h3><p>+258 XX XXX XXXX</p></div></a>
-<a class="exp clicavel" href="mailto:cotanegayo@gmail.com"><i class="bi bi-envelope ico"></i><div><h3>Email</h3><p>cotanegayo@gmail.com</p></div></a>
+<a class="exp clicavel" href="tel:(+258) 872479799 / 840225894"><i class="bi bi-telephone ico"></i><div><h3>Telefone</h3><p>+258 XX XXX XXXX</p></div></a>
+<a class="exp clicavel" href="https://mail.google.com/mail/?view=cm&to=cotanegayo@gmail.com&su=Proposta profissional" target="_blank"><i class="bi bi-envelope ico"></i><div><h3>Email</h3><p>cotanegayo@gmail.com</p></div></a>
 <a class="exp clicavel" href="https://linkedin.com/in/gaio-magaia-4169251b1"><i class="bi bi-linkedin ico"></i><div><h3>LinkedIn</h3><p>gaio-magaia</p></div></a>
 <a class="exp clicavel" href="https://github.com/gaiomagaia"><i class="bi bi-github ico"></i><div><h3>GitHub</h3><p>gaiomagaia</p></div></a>
-<a class="exp clicavel" href="https://www.kaggle.com/SEU-UTILIZADOR"><span class="ico ico-k">K</span><div><h3>Kaggle</h3><p>SEU-UTILIZADOR</p></div></a>
+<a class="exp clicavel" href="https://www.kaggle.com/khotanemagaya"><span class="ico ico-k">K</span><div><h3>Kaggle</h3><p>khotanemagaya</p></div></a>
 </div>
 ```
