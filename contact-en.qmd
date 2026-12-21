@@ -5,11 +5,16 @@ page-layout: full
 ---
 
 ```{=html}
-<p class="convite">I am open to new challenges and professional opportunities in data analytics, business intelligence and monitoring and evaluation. Let's talk!</p>
+<div class="convite">
+<p>Open to new challenges and professional opportunities in data analysis, operations and data management. The goal is to find answers in data and turn information into conclusions that are unbiased, consistent and efficient.</p>
+<p>Available for full-time or fixed-term contracts, consultancy, participation in academic or professional research, and collaborative projects.</p>
+<p>Research and innovation with new technologies are essential to validate findings and make sure conclusions can be trusted. If you have a vacancy, a project or a question that data can answer, write to me or call.</p>
+</div>
+
+
 
 <div class="expgrid contactos">
-<a class="exp clicavel" href="tel:(+258) 872479799 / 840225894"><i class="bi bi-telephone ico"></i><div><h3>Phone</h3><p>+258 XX XXX XXXX</p></div></a>
-<a class="exp clicavel" href="https://mail.google.com/mail/?view=cm&to=cotanegayo@gmail.com&su=Proposta profissional" target="_blank"><i class="bi bi-envelope ico"></i><div><h3>Email</h3><p>cotanegayo@gmail.com</p></div></a>
+<div class="exp" style="display:flex;align-items:center;gap:18px"><i class="bi bi-telephone ico"></i><div><h3>Telefone</h3><p><a href="tel:+258872479799">+258 87 247 9799</a><br><a href="tel:+258840225894">+258 84 022 5894</a></p></div></div><a class="exp clicavel" href="https://mail.google.com/mail/?view=cm&to=cotanegayo@gmail.com&su=Proposta profissional" target="_blank"><i class="bi bi-envelope ico"></i><div><h3>Email</h3><p>cotanegayo@gmail.com</p></div></a>
 <a class="exp clicavel" href="https://linkedin.com/in/gaio-magaia-4169251b1"><i class="bi bi-linkedin ico"></i><div><h3>LinkedIn</h3><p>gaio-magaia</p></div></a>
 <a class="exp clicavel" href="https://github.com/gaiomagaia"><i class="bi bi-github ico"></i><div><h3>GitHub</h3><p>gaiomagaia</p></div></a>
 <a class="exp clicavel" href="https://www.kaggle.com/khotanemagaya"><span class="ico ico-k">K</span><div><h3>Kaggle</h3><p>khotanemagaya</p></div></a>
