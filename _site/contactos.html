@@ -268,19 +268,19 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-menu" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Menu</span>
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-pt" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">PT</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-menu">    
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-pt">    
         <li>
     <a class="dropdown-item" href="./index.html">
  <span class="dropdown-text">Sobre mim</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./skills.html">
- <span class="dropdown-text">Skills</span></a>
+ <span class="dropdown-text">Competências</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./projectos.html">
@@ -300,16 +300,37 @@ ul.task-list li input[type="checkbox"] {
   </li>  
     </ul>
   </li>
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">PT</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-en" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">EN</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-en">    
+        <li>
+    <a class="dropdown-item" href="./en.html">
+ <span class="dropdown-text">About Me</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./en.html"> 
-<span class="menu-text">EN</span></a>
+        <li>
+    <a class="dropdown-item" href="./skills-en.html">
+ <span class="dropdown-text">Skills</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./projects-en.html">
+ <span class="dropdown-text">Projects</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./experience-en.html">
+ <span class="dropdown-text">Experience</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./education-en.html">
+ <span class="dropdown-text">Education</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./contact-en.html">
+ <span class="dropdown-text">Contact</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -477,7 +498,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/gaiomagaia\.github\.io\/portfolio\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
