@@ -8,7 +8,8 @@ page-layout: full
 <div class="pedido-wrap">
 <details id="pedido-box">
 <summary>Pedir contacto ▾</summary>
-https://://formspree.io/f/mzegjnvq<h3>Pedir contacto de uma referência</h3>
+<form id="pedido" class="pedido" action="https://formspree.io/f/mzegjnvq" method="POST">
+<h3>Pedir contacto de uma referência</h3>
 <label>Referência
 <select name="referencia" id="ref-select">
 <option>Francelino Sumburane</option>
