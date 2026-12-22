@@ -5,13 +5,53 @@ page-layout: full
 ---
 
 ```{=html}
+<div class="pedido-wrap">
+<details id="pedido-box">
+<summary>Request contact ▾</summary>
+<form id="pedido" class="pedido" action="https://formspree.io/f/mzegjnvq" method="POST">
+<h3>Request a reference's contact</h3>
+<label>Reference
+<select name="referencia" id="ref-select">
+<option>Francelino Sumburane</option>
+<option>Alvaro Quintas</option>
+<option>Isidro Macaringui</option>
+<option>Adriano Uassiquete</option>
+<option>Corina Abel de Assis</option>
+</select></label>
+<label>Your name<input type="text" name="nome" required></label>
+<label>Your email<input type="email" name="email" required></label>
+<label>Organisation or vacancy<input type="text" name="organizacao"></label>
+<label>Message<textarea name="mensagem" rows="4"></textarea></label>
+<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+<button type="submit">Send request</button>
+<p class="nota">The request is sent to Gaio Magaia, who shares contact details with the reference's consent.</p>
+</form>
+</details>
+</div>
+
 <div class="expgrid">
 
-<div class="exp ref"><div class="avatar">FS</div><div><h3>Francelino Sumburane</h3><p class="cargo">Project Coordinator, Accelerating School Readiness (ASR)</p><p class="org">ASR Project</p><a class="btn-ref" href="mailto:cotanegayo@gmail.com?subject=Reference%20contact%20request%20-%20Francelino%20Sumburane">Request contact</a></div></div>
+<div class="exp ref"><div class="avatar">FS</div><div><h3>Francelino Sumburane</h3><p class="cargo">Coordinator, Accelerating School Readiness (ASR) Project</p><p class="org">ASR Project</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
-<div class="exp ref"><div class="avatar">AQ</div><div><h3>Alvaro Quintas</h3><p class="cargo">Head of Operations and Systems</p><p class="org">VIP Group Mozambique</p><a class="btn-ref" href="mailto:cotanegayo@gmail.com?subject=Reference%20contact%20request%20-%20Alvaro%20Quintas">Request contact</a></div></div>
+<div class="exp ref"><div class="avatar">AQ</div><div><h3>Alvaro Quintas</h3><p class="cargo">Head of Operations and Systems</p><p class="org">VIP Group Mozambique</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
-<div class="exp ref"><div class="avatar">AU</div><div><h3>Adriano Uassiquete</h3><p class="cargo">Deputy Director for Undergraduate Studies</p><p class="org">Faculty of Education, UEM</p><a class="btn-ref" href="mailto:cotanegayo@gmail.com?subject=Reference%20contact%20request%20-%20Adriano%20Uassiquete">Request contact</a></div></div>
+<div class="exp ref"><div class="avatar">IM</div><div><h3>Isidro Macaringui</h3><p class="cargo">Project Coordinator</p><p class="areas">CSO Support · Political Advocacy · Agriculture, Land and Natural Resources Governance</p><p class="org">National Peasants' Union (UNAC)</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
+
+<div class="exp ref"><div class="avatar">AU</div><div><h3>Adriano Uassiquete</h3><p class="cargo">Deputy Director for Undergraduate Studies</p><p class="org">Faculty of Education, UEM</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
+
+<div class="exp ref"><div class="avatar">CA</div><div><h3>Corina Abel de Assis</h3><p class="cargo">Doctoral Researcher in Psychology</p><p class="org">Faculty of Education, UEM</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
 </div>
+
+<script>
+document.querySelectorAll('.btn-ref').forEach(function (b) {
+  b.addEventListener('click', function (e) {
+    e.preventDefault();
+    var nome = b.closest('.ref').querySelector('h3').textContent.trim();
+    document.getElementById('ref-select').value = nome;
+    document.getElementById('pedido-box').open = true;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
 ```

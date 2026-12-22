@@ -310,3 +310,76 @@ a.clicavel img {
   background: var(--accent);
   color: var(--bs-body-bg);
 }
+
+.ref .areas {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin: 0 0 8px;
+}
+
+/* ===== Formulário de pedido ===== */
+.pedido {
+  border: 1px solid var(--bs-border-color);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 32px;
+  max-width: 640px;
+}
+
+.pedido label { display: block; margin-bottom: 14px; font-weight: 600; }
+
+.pedido input, .pedido select, .pedido textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 8px;
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  font: inherit;
+}
+
+.pedido button {
+  background: var(--accent);
+  color: var(--bs-body-bg);
+  border: 0;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pedido .nota { font-size: 0.9rem; opacity: 0.85; margin-top: 14px; }
+
+/* ===== Pedido de contacto em menu no canto superior direito ===== */
+.pedido-wrap {
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.pedido-wrap summary {
+  list-style: none;
+  cursor: pointer;
+  background: var(--accent);
+  color: var(--bs-body-bg);
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: 700;
+}
+
+.pedido-wrap summary::-webkit-details-marker { display: none; }
+
+.pedido-wrap .pedido {
+  position: absolute;
+  right: 0;
+  top: 48px;
+  z-index: 20;
+  width: min(460px, 92vw);
+  margin-top: 0;
+  background: var(--bs-body-bg);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
