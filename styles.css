@@ -1,4 +1,6 @@
-/* ===== Animação de entrada ===== */
+/* ============================================================
+   ANIMAÇÃO DE ENTRADA
+   ============================================================ */
 #quarto-content {
   animation: aparecer 1.2s ease-out both;
 }
@@ -8,7 +10,9 @@
   to   { opacity: 1; transform: translateY(0); }
 }
 
-/* ===== Cor de destaque (verde) ===== */
+/* ============================================================
+   COR DE DESTAQUE (verde)
+   ============================================================ */
 :root {
   --accent: #19a98f;
 }
@@ -17,7 +21,35 @@
   --accent: #4fe3c1;
 }
 
-/* ===== Skills: cartões ===== */
+/* ============================================================
+   ETIQUETAS DAS FERRAMENTAS
+   ============================================================ */
+.tags span {
+  display: inline-block;
+  font-size: 0.75rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 20px;
+  padding: 2px 10px;
+  margin: 0 6px 6px 0;
+}
+
+.tags .excel    { background: #1d6f42; color: #fff; border-color: #1d6f42; }
+.tags .powerbi  { background: #f2c811; color: #222; border-color: #f2c811; }
+.tags .vscode   { background: #007acc; color: #fff; border-color: #007acc; }
+.tags .kobo     { background: #00a3a1; color: #fff; border-color: #00a3a1; }
+.tags .spss     { background: #7b5ea7; color: #fff; border-color: #7b5ea7; }
+.tags .r        { background: #276dc3; color: #fff; border-color: #276dc3; }
+.tags .python   { background: #3776ab; color: #fff; border-color: #3776ab; }
+.tags .sql      { background: #c26a00; color: #fff; border-color: #c26a00; }
+.tags .forms    { background: #7248b6; color: #fff; border-color: #7248b6; }
+.tags .lemi     { background: #d9534f; color: #fff; border-color: #d9534f; }
+.tags .platform { background: #6c757d; color: #fff; border-color: #6c757d; }
+.tags .api      { background: #6c757d; color: #fff; border-color: #6c757d; }
+.tags .erp      { background: #6c757d; color: #fff; border-color: #6c757d; }
+
+/* ============================================================
+   SKILLS: cartões em dois blocos
+   ============================================================ */
 .skgrid {
   display: grid;
   gap: 16px;
@@ -34,6 +66,7 @@
   border-radius: 12px;
   padding: 20px;
 }
+
 .sk .bi {
   font-size: 2rem;
   color: var(--accent);
@@ -42,31 +75,9 @@
 .sk h4 { margin: 8px 0; color: var(--accent); }
 .sk p  { margin: 8px 0 0; }
 
-/* ===== Etiquetas das ferramentas ===== */
-.tags span {
-  display: inline-block;
-  font-size: 0.75rem;
-  border: 1px solid var(--bs-border-color);
-  border-radius: 20px;
-  padding: 2px 10px;
-  margin: 0 6px 6px 0;
-}
-
-.tags .excel    { background: #1d6f42; color: #fff; border-color: #1d6f42; }
-.tags .powerbi  { background: #f2c811; color: #222; border-color: #f2c811; }
-.tags .vscode   { background: #007acc; color: #fff; border-color: #007acc; }
-.tags .kobo     { background: #00a3a1; color: #fff; border-color: #00a3a1; }
-.tags .spss     { background: #7b5ea7; color: #fff; border-color: #7b5ea7; }
-.tags .r        { background: #276dc3; color: #fff; border-color: #276dc3; }
-.tags .platform { background: #6c757d; color: #fff; border-color: #6c757d; }
-
-.tags .python   { background: #3776ab; color: #fff; border-color: #3776ab; }
-.tags .sql      { background: #c26a00; color: #fff; border-color: #c26a00; }
-.tags .api      { background: #6c757d; color: #fff; border-color: #6c757d; }
-.tags .erp      { background: #6c757d; color: #fff; border-color: #6c757d; }
-.tags .forms    { background: #7248b6; color: #fff; border-color: #7248b6; }
-.tags .lemi     { background: #d9534f; color: #fff; border-color: #d9534f; }
-/* ===== Experiência: cartões em blocos de dois ===== */
+/* ============================================================
+   CARTÕES GERAIS (Experiência, Formação, Referências...)
+   ============================================================ */
 .expgrid {
   display: grid;
   gap: 20px;
@@ -119,7 +130,9 @@
   margin-right: 10px;
 }
 
-/* ===== Projectos: lista e detalhe ===== */
+/* ============================================================
+   CARTÕES CLICÁVEIS (comum a Projectos e Contactos)
+   ============================================================ */
 [hidden] { display: none !important; }
 
 a.clicavel {
@@ -140,6 +153,39 @@ a.clicavel .mais {
   margin-top: 10px;
 }
 
+/* ============================================================
+   PROJECTOS: lista horizontal com foto à direita
+   ============================================================ */
+#lista { grid-template-columns: 1fr; }
+
+#lista a.clicavel {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  align-items: center;
+}
+
+#lista a.clicavel .info { flex: 1; }
+
+#lista a.clicavel img {
+  order: 2;
+  width: 45%;
+  height: 260px;
+  object-fit: contain;
+  object-position: top;
+  border-radius: 10px;
+  border: 1px solid var(--bs-border-color);
+  flex-shrink: 0;
+}
+
+@media (max-width: 800px) {
+  #lista a.clicavel { flex-direction: column; align-items: flex-start; }
+  #lista a.clicavel img { order: 0; width: 100%; height: auto; }
+}
+
+/* ============================================================
+   PROJECTOS: página de detalhe
+   ============================================================ */
 .projeto { animation: aparecer 0.7s ease-out both; }
 
 .projeto h2 { margin-top: 0; }
@@ -174,37 +220,15 @@ a.clicavel .mais {
   padding: 12px;
 }
 
-.kpis b { display: block; font-size: 1.6rem; color: var(--accent); }
-
-/* ===== Projectos: lista horizontal com foto à direita ===== */
-#lista { grid-template-columns: 1fr; }
-
-a.clicavel {
-  display: flex;
-  flex-direction: row;
-  gap: 28px;
-  align-items: center;
+.kpis b {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--accent);
 }
 
-a.clicavel .info { flex: 1; }
-
-a.clicavel img {
-  order: 2;
-  width: 45%;
-  height: 260px;
-  object-fit: contain;
-  object-position: top;
-  border-radius: 10px;
-  border: 1px solid var(--bs-border-color);
-  flex-shrink: 0;
-}
-
-@media (max-width: 800px) {
-  a.clicavel { flex-direction: column; align-items: flex-start; }
-  a.clicavel img { order: 0; width: 100%; height: auto; }
-}
-
-/* ===== Formação: cartões com logótipo e certificado ===== */
+/* ============================================================
+   FORMAÇÃO: cartões com logótipo e certificado
+   ============================================================ */
 .edugrid { align-items: start; }
 
 .edu summary {
@@ -241,9 +265,14 @@ a.clicavel img {
   animation: aparecer 0.6s ease-out both;
 }
 
-
-/* ===== Contactos ===== */
-.contactos a.clicavel { gap: 18px; }
+/* ============================================================
+   CONTACTOS
+   ============================================================ */
+.contactos a.clicavel {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
 
 .contactos .ico {
   font-size: 1.8rem;
@@ -259,7 +288,7 @@ a.clicavel img {
 }
 
 .contactos h3 { font-size: 1.1rem; }
-.contactos p { margin: 2px 0 0; word-break: break-all; }
+.contactos p  { margin: 2px 0 0; word-break: break-all; }
 
 .convite {
   border-left: 4px solid var(--accent);
@@ -270,7 +299,9 @@ a.clicavel img {
 
 .convite p { margin: 0 0 12px; }
 
-/* ===== Referências ===== */
+/* ============================================================
+   REFERÊNCIAS
+   ============================================================ */
 .ref {
   display: flex;
   gap: 18px;
@@ -292,7 +323,8 @@ a.clicavel img {
 }
 
 .ref h3 { margin: 0; }
-.ref .org { margin: 4px 0 14px; opacity: 0.85; }
+.ref .org   { margin: 4px 0 14px; opacity: 0.85; }
+.ref .areas { font-size: 0.85rem; opacity: 0.85; margin: 0 0 8px; }
 
 .ref .btn-ref {
   display: inline-block;
@@ -311,25 +343,53 @@ a.clicavel img {
   color: var(--bs-body-bg);
 }
 
-.ref .areas {
-  font-size: 0.85rem;
-  opacity: 0.85;
-  margin: 0 0 8px;
+/* ============================================================
+   PEDIDO DE CONTACTO (botão no canto + painel)
+   ============================================================ */
+.pedido-wrap {
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  margin-bottom: 16px;
 }
 
-/* ===== Formulário de pedido ===== */
+.pedido-wrap summary {
+  list-style: none;
+  cursor: pointer;
+  background: var(--accent);
+  color: var(--bs-body-bg);
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: 700;
+}
+
+.pedido-wrap summary::-webkit-details-marker { display: none; }
+
 .pedido {
+  position: absolute;
+  right: 0;
+  top: 48px;
+  z-index: 20;
+  width: min(460px, 92vw);
+  background: var(--bs-body-bg);
   border: 1px solid var(--bs-border-color);
   border-left: 4px solid var(--accent);
   border-radius: 12px;
   padding: 24px;
-  margin-top: 32px;
-  max-width: 640px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
 }
 
-.pedido label { display: block; margin-bottom: 14px; font-weight: 600; }
+.pedido h3 { margin-top: 0; }
 
-.pedido input, .pedido select, .pedido textarea {
+.pedido label {
+  display: block;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.pedido input,
+.pedido select,
+.pedido textarea {
   display: block;
   width: 100%;
   margin-top: 6px;
@@ -351,35 +411,8 @@ a.clicavel img {
   cursor: pointer;
 }
 
-.pedido .nota { font-size: 0.9rem; opacity: 0.85; margin-top: 14px; }
-
-/* ===== Pedido de contacto em menu no canto superior direito ===== */
-.pedido-wrap {
-  display: flex;
-  justify-content: flex-end;
-  position: relative;
-  margin-bottom: 16px;
-}
-
-.pedido-wrap summary {
-  list-style: none;
-  cursor: pointer;
-  background: var(--accent);
-  color: var(--bs-body-bg);
-  border-radius: 20px;
-  padding: 8px 20px;
-  font-weight: 700;
-}
-
-.pedido-wrap summary::-webkit-details-marker { display: none; }
-
-.pedido-wrap .pedido {
-  position: absolute;
-  right: 0;
-  top: 48px;
-  z-index: 20;
-  width: min(460px, 92vw);
-  margin-top: 0;
-  background: var(--bs-body-bg);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+.pedido .nota {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin: 14px 0 0;
 }
