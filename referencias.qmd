@@ -8,13 +8,12 @@ page-layout: full
 <div class="pedido-wrap">
 <details id="pedido-box">
 <summary>Pedir contacto ▾</summary>
-<form id="pedido" class="pedido" action="https://formspree.io/f/https://formspree.io/f/mzegjnvq" method="POST">
-<h3>Pedir contacto de uma referência</h3>
+https://://formspree.io/f/mzegjnvq<h3>Pedir contacto de uma referência</h3>
 <label>Referência
 <select name="referencia" id="ref-select">
 <option>Francelino Sumburane</option>
 <option>Alvaro Quintas</option>
-<option>Isidro Macaringui</option>
+<option>Isidro Macaringue</option>
 <option>Adriano Uassiquete</option>
 <option>Corina Abel de Assis</option>
 </select></label>
@@ -35,7 +34,7 @@ page-layout: full
 
 <div class="exp ref"><div class="avatar">AQ</div><div><h3>Alvaro Quintas</h3><p class="cargo">Líder de Operações e Sistemas</p><p class="org">VIP Grupo Moçambique</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
 
-<div class="exp ref"><div class="avatar">IM</div><div><h3>Isidro Macaringui</h3><p class="cargo">Coordenador de Projectos</p><p class="areas">Apoio a Organizações da Sociedade Civil · Advocacia Política · Governação da Agricultura, Terra e Recursos Naturais</p><p class="org">União Nacional de Camponeses (UNAC)</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
+<div class="exp ref"><div class="avatar">IM</div><div><h3>Isidro Macaringue</h3><p class="cargo">Coordenador de Projectos</p><p class="areas">Apoio a Organizações da Sociedade Civil · Advocacia Política · Governação da Agricultura, Terra e Recursos Naturais</p><p class="org">União Nacional de Camponeses (UNAC)</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
 
 <div class="exp ref"><div class="avatar">AU</div><div><h3>Adriano Uassiquete</h3><p class="cargo">Director-Adjunto para a Graduação</p><p class="org">Faculdade de Educação, UEM</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
 
