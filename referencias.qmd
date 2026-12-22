@@ -1,0 +1,17 @@
+---
+title: "Referências"
+lang: pt
+page-layout: full
+---
+
+```{=html}
+<div class="expgrid">
+
+<div class="exp ref"><div class="avatar">FS</div><div><h3>Francelino Sumburane</h3><p class="cargo">Coordenador do Projecto Accelerating School Readiness (ASR)</p><p class="org">Projecto ASR</p><a class="btn-ref" href="mailto:cotanegayo@gmail.com?subject=Pedido%20de%20contacto%20de%20refer%C3%AAncia%20-%20Francelino%20Sumburane">Pedir contacto</a></div></div>
+
+<div class="exp ref"><div class="avatar">AQ</div><div><h3>Alvaro Quintas</h3><p class="cargo">Líder de Operações e Sistemas</p><p class="org">VIP Grupo Moçambique</p><a class="btn-ref" href="mailto:cotanegayo@gmail.com?subject=Pedido%20de%20contacto%20de%20refer%C3%AAncia%20-%20Alvaro%20Quintas">Pedir contacto</a></div></div>
+
+<div class="exp ref"><div class="avatar">AU</div><div><h3>Adriano Uassiquete</h3><p class="cargo">Director-Adjunto para a Graduação</p><p class="org">Faculdade de Educação, UEM</p><a class="btn-ref" href="mailto:cotanegayo@gmail.com?subject=Pedido%20de%20contacto%20de%20refer%C3%AAncia%20-%20Adriano%20Uassiquete">Pedir contacto</a></div></div>
+
+</div>
+```

@@ -21,6 +21,8 @@ website:
             text: "Formação"
           - href: contactos.qmd
             text: "Contactos"
+            - href: referencias.qmd
+            text: "Referências"
       - text: "EN"
         menu:
           - href: en.qmd
@@ -35,6 +37,8 @@ website:
             text: "Education"
           - href: contact-en.qmd
             text: "Contact"
+            - href: references-en.qmd
+            text: "References"
 
 format:
   html:

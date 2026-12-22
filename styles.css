@@ -269,3 +269,44 @@ a.clicavel img {
 }
 
 .convite p { margin: 0 0 12px; }
+
+/* ===== Referências ===== */
+.ref {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.ref .avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bs-body-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.ref h3 { margin: 0; }
+.ref .org { margin: 4px 0 14px; opacity: 0.85; }
+
+.ref .btn-ref {
+  display: inline-block;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.ref .btn-ref:hover {
+  background: var(--accent);
+  color: var(--bs-body-bg);
+}
