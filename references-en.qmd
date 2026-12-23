@@ -1,45 +1,45 @@
 ---
-title: "Referências"
-lang: pt
+title: "References"
+lang: en
 page-layout: full
 ---
 
 ```{=html}
 <div class="pedido-wrap">
 <details id="pedido-box">
-<summary>Pedir contacto ▾</summary>
-<form id="pedido" class="pedido" action="https://formspree.io/f/mzegjnvq" method="POST">
-<h3>Pedir contacto de uma referência</h3>
-<label>Referência
+<summary>Request contact ▾</summary>
+<form id="pedido" class="pedido" action="https://formspree.io/f/SEU-CODIGO" method="POST">
+<h3>Request a reference's contact</h3>
+<label>Reference
 <select name="referencia" id="ref-select">
 <option>Francelino Sumburane</option>
 <option>Alvaro Quintas</option>
-<option>Isidro Macaringue</option>
+<option>Isidro Macaringui</option>
 <option>Adriano Uassiquete</option>
 <option>Corina Abel de Assis</option>
 </select></label>
-<label>O seu nome<input type="text" name="nome" required></label>
-<label>O seu email<input type="email" name="email" required></label>
-<label>Organização ou vaga<input type="text" name="organizacao"></label>
-<label>Mensagem<textarea name="mensagem" rows="4"></textarea></label>
+<label>Your name<input type="text" name="nome" required></label>
+<label>Your email<input type="email" name="email" required></label>
+<label>Organisation or vacancy<input type="text" name="organizacao"></label>
+<label>Message<textarea name="mensagem" rows="4"></textarea></label>
 <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-<button type="submit">Enviar pedido</button>
-<p class="nota">O pedido é enviado a Gaio Magaia, que partilha os contactos mediante o consentimento da referência.</p>
+<button type="submit">Send request</button>
+<p class="nota">The request is sent to Gaio Magaia, who shares contact details with the reference's consent.</p>
 </form>
 </details>
 </div>
 
 <div class="expgrid">
 
-<div class="exp ref"><div class="avatar">FS</div><div><h3>Francelino Sumburane</h3><p class="cargo">Coordenador do Projecto Accelerating School Readiness (ASR)</p><p class="org">Projecto ASR</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
+<div class="exp ref"><div class="avatar">FS</div><div><h3>Francelino Sumburane</h3><p class="cargo">Coordinator, Accelerating School Readiness (ASR) Project</p><p class="org">ASR Project</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
-<div class="exp ref"><div class="avatar">AQ</div><div><h3>Alvaro Quintas</h3><p class="cargo">Líder de Operações e Sistemas</p><p class="org">VIP Grupo Moçambique</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
+<div class="exp ref"><div class="avatar">AQ</div><div><h3>Alvaro Quintas</h3><p class="cargo">Head of Operations and Systems</p><p class="org">VIP Group Mozambique</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
-<div class="exp ref"><div class="avatar">IM</div><div><h3>Isidro Macaringue</h3><p class="cargo">Coordenador de Projectos</p><p class="areas">Apoio a Organizações da Sociedade Civil · Advocacia Política · Governação da Agricultura, Terra e Recursos Naturais</p><p class="org">União Nacional de Camponeses (UNAC)</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
+<div class="exp ref"><div class="avatar">IM</div><div><h3>Isidro Macaringui</h3><p class="cargo">Project Coordinator</p><p class="areas">CSO Support · Political Advocacy · Agriculture, Land and Natural Resources Governance</p><p class="org">National Peasants' Union (UNAC)</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
-<div class="exp ref"><div class="avatar">AU</div><div><h3>Adriano Uassiquete</h3><p class="cargo">Director-Adjunto para a Graduação</p><p class="org">Faculdade de Educação, UEM</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
+<div class="exp ref"><div class="avatar">AU</div><div><h3>Adriano Uassiquete</h3><p class="cargo">Deputy Director for Undergraduate Studies</p><p class="org">Faculty of Education, UEM</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
-<div class="exp ref"><div class="avatar">CA</div><div><h3>Corina Abel de Assis</h3><p class="cargo">Investigadora de Doutoramento em Psicologia</p><p class="org">Faculdade de Educação, UEM</p><a class="btn-ref" href="#pedido-box">Pedir contacto</a></div></div>
+<div class="exp ref"><div class="avatar">CA</div><div><h3>Corina Abel de Assis</h3><p class="cargo">Doctoral Researcher in Psychology</p><p class="org">Faculty of Education, UEM</p><a class="btn-ref" href="#pedido-box">Request contact</a></div></div>
 
 </div>
 
